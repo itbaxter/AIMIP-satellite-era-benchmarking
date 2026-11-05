@@ -1,0 +1,301 @@
+path,bytes,ensemble
+ClimTrendBench/main/data/hsf250_member_trends/NeuralGCM37_hsf250_trend_1981_2014.nc,938242,NeuralGCM 37-member
+ClimTrendBench/main/data/hsf250_member_trends/ACE2_FIXED_hsf250_trend_1981_2014.nc,6760201,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/hsf250_member_trends/ACE2_37_hsf250_trend_1981_2014.nc,6687023,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/waf_diagnostics/greenland_z/ACE2_FIXED.npz,129698,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/waf_diagnostics/greenland_z/ACE2_37.npz,129698,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/waf_diagnostics/greenland_z/NGCM.npz,128514,NeuralGCM 37-member
+ClimTrendBench/main/data/jet_timeseries/ua_ace2_37_jetlatitude_djf_1981_2014.nc,395192,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/jet_timeseries/ua_ace2_37_jetspeed_djf_1981_2014.nc,395179,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/jet_timeseries/ua_ace2_fixed_jetlatitude_djf_1981_2024.nc,395192,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/jet_timeseries/ua_ngcm_jetlatitude_djf_1981_2024.nc,19482,NeuralGCM 37-member
+ClimTrendBench/main/data/jet_timeseries/ua_ngcm_jetspeed_djf_1981_2024.nc,19471,NeuralGCM 37-member
+ClimTrendBench/main/data/jet_timeseries/ua_ngcm_jetlatitude_djf_1981_2014.nc,19482,NeuralGCM 37-member
+ClimTrendBench/main/data/jet_timeseries/ua_ace2_37_jetspeed_djf_1981_2024.nc,395179,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/jet_timeseries/ua_ace2_fixed_jetspeed_djf_1981_2024.nc,395179,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/jet_timeseries/ua_ace2_37_jetlatitude_djf_1981_2024.nc,395192,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/jet_timeseries/ua_ngcm_jetspeed_djf_1981_2014.nc,19471,NeuralGCM 37-member
+ClimTrendBench/main/data/gill_series/ACE2_FIXED_G_psi250_1981_2014.nc,25064,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/gill_series/ACE2_37_G_psi250_1981_2014.nc,25073,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/gill_series/NeuralGCM37_G_psi250_1981_2014.nc,25013,NeuralGCM 37-member
+ClimTrendBench/main/data/eswj/ua_ace2_37_eswj200_jja_1979_2024.nc,20514,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj/ua_ace2_fixed_eswj250_jja_1981_2014.nc,20133,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj/ua_ace2_fixed_eswj200_jja_1979_2024.nc,20576,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj/ua_ngcm_eswj200_jja_1979_2024.nc,21930,NeuralGCM 37-member
+ClimTrendBench/main/data/eswj/ua_ace2_37_eswj250_jja_1981_2014.nc,18080,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj/ua_ace2_37_eswj250_jja_1979_2024.nc,20508,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj/ua_ngcm_eswj250_jja_1981_2014.nc,20788,NeuralGCM 37-member
+ClimTrendBench/main/data/monthly_streamfunction/hsf_va_ngcm_monthly_1981_2014.nc,494679428,NeuralGCM 37-member
+ClimTrendBench/main/data/monthly_streamfunction/hsf_va_ace2_fixed_monthly_1981_2014.nc,3912899495,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/monthly_streamfunction/hsf_va_ace2_37_monthly_1981_2014.nc,3912899495,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/sh_gradient_single_lev/ta200grad_ngcm_djf_sh_1979_2022.nc,18246,NeuralGCM 37-member
+ClimTrendBench/main/data/sh_gradient_single_lev/ta300grad_ngcm_djf_sh_1979_2022.nc,17613,NeuralGCM 37-member
+ClimTrendBench/main/data/sh_gradient_single_lev/ta250grad_ngcm_djf_sh_1979_2022.nc,18047,NeuralGCM 37-member
+ClimTrendBench/main/data/sh_gradient_single_lev/ta200grad_ace2_37_djf_sh_1979_2022.nc,21135,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/sh_gradient_single_lev/ta300grad_ace2_fixed_djf_sh_1979_2022.nc,21804,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/sh_gradient_single_lev/ta300grad_ace2_37_djf_sh_1979_2022.nc,20757,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/sh_gradient_single_lev/ta250grad_ace2_37_djf_sh_1979_2022.nc,21012,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/sh_gradient_single_lev/ta200grad_ace2_fixed_djf_sh_1979_2022.nc,22335,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/sh_gradient_single_lev/ta250grad_ace2_fixed_djf_sh_1979_2022.nc,22056,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj_trends/ua_ace2_fixed_eswj250_jja_trend_1981_2014.nc,39716,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj_trends/ua_ace2_37_eswj200_jja_trend_1979_2024.nc,39713,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj_trends/ua_ace2_fixed_eswj200_jja_trend_1979_2024.nc,39719,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj_trends/ua_ngcm_eswj200_jja_trend_1979_2024.nc,40907,NeuralGCM 37-member
+ClimTrendBench/main/data/eswj_trends/ua_ngcm_eswj250_jja_trend_1981_2014.nc,40904,NeuralGCM 37-member
+ClimTrendBench/main/data/eswj_trends/ua_ace2_37_eswj250_jja_trend_1979_2024.nc,39682,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj_trends/ua_ace2_37_eswj250_jja_trend_1981_2014.nc,39727,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj_spatial/ua_ngcm_eswjmap200_jja_1979_2014.nc,1362025,NeuralGCM 37-member
+ClimTrendBench/main/data/eswj_spatial/ua_ngcm_eswjmap200_jja_1981_2015.nc,1356862,NeuralGCM 37-member
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_37_eswjmap200_jja_1979_2019.nc,9502721,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_fixed_eswjmap250_jja_1981_2014.nc,9376110,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_37_eswjmap200_jja_1981_2015.nc,9428060,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_37_eswjmap200_jja_1981_2019.nc,9468415,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj_spatial/ua_ngcm_eswjmap200_jja_1981_2020.nc,1223368,NeuralGCM 37-member
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_37_eswjmap200_jja_1981_2014.nc,8571261,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_37_eswjmap250_jja_1981_2019.nc,9469639,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj_spatial/ua_ngcm_eswjmap200_jja_1981_2014.nc,1224298,NeuralGCM 37-member
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_37_eswjmap200_jja_1979_2014.nc,9450159,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_fixed_eswjmap200_jja_1981_2014.nc,8535783,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj_spatial/ua_ngcm_eswjmap250_jja_1981_2015.nc,1359467,NeuralGCM 37-member
+ClimTrendBench/main/data/eswj_spatial/ua_ngcm_eswjmap200_jja_1981_2019.nc,1361043,NeuralGCM 37-member
+ClimTrendBench/main/data/eswj_spatial/ua_ngcm_eswjmap250_jja_1981_2014.nc,1357846,NeuralGCM 37-member
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_37_eswjmap200_jja_1981_2020.nc,8566398,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj_spatial/ua_ngcm_eswjmap250_jja_1981_2019.nc,1359637,NeuralGCM 37-member
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_fixed_eswjmap200_jja_1981_2019.nc,9425973,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_fixed_eswjmap200_jja_1981_2020.nc,8536230,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj_spatial/ua_ngcm_eswjmap200_jja_1979_2019.nc,1367077,NeuralGCM 37-member
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_37_eswjmap250_jja_1981_2015.nc,9449781,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_fixed_eswjmap200_jja_1979_2019.nc,9457398,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_fixed_eswjmap250_jja_1981_2019.nc,9427197,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_fixed_eswjmap200_jja_1981_2015.nc,9381224,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_fixed_eswjmap200_jja_1979_2014.nc,9395134,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_fixed_eswjmap250_jja_1981_2015.nc,9405262,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/eswj_spatial/ua_ace2_37_eswjmap250_jja_1981_2014.nc,9421903,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/tropical_q850_t250/ACE2_37_tropical_q850_t250_annual.nc,97709,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/tropical_q850_t250/ACE2_FIXED_tropical_q850_t250_annual.nc,101767,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/tropical_q850_t250/NeuralGCM37_tropical_q850_t250_annual.nc,99324,NeuralGCM 37-member
+ClimTrendBench/main/data/surface_trends/pr_ace2_37_annual_timeseries_1981_2014.nc,36617,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/glob_strat_ta/ta100_ngcm_djf_glob_1979_2022.nc,16591,NeuralGCM 37-member
+ClimTrendBench/main/data/glob_strat_ta/ta100_ace2_fixed_djf_glob_1979_2022.nc,20474,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/glob_strat_ta/ta50_ace2_37_djf_glob_1979_2022.nc,19696,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/glob_strat_ta/ta50_ace2_fixed_djf_glob_1979_2022.nc,20900,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/glob_strat_ta/ta100_ace2_37_djf_glob_1979_2022.nc,19666,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/glob_strat_ta/ta50_ngcm_djf_glob_1979_2022.nc,16623,NeuralGCM 37-member
+ClimTrendBench/main/data/sh_djf_jet_index/ua_ace2_37_jja_sh_jet_index_1979_2022.nc,23075,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/sh_djf_jet_index/ua_ace2_fixed_jja_nh_jet_index_1979_2022.nc,22961,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/sh_djf_jet_index/ua_ace2_fixed_jja_sh_jet_index_1979_2022.nc,23884,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/sh_djf_jet_index/ta_ace2_37_djf_nh_jet_index_1979_2022.nc,21961,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/sh_djf_jet_index/ta_ace2_37_jja_sh_jet_index_1979_2022.nc,22013,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/sh_djf_jet_index/ta_ace2_fixed_jja_nh_jet_index_1979_2022.nc,23135,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/sh_djf_jet_index/ta_ace2_fixed_djf_sh_jet_index_1979_2022.nc,23332,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/sh_djf_jet_index/ua_ace2_fixed_djf_sh_jet_index_1979_2022.nc,23520,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/sh_djf_jet_index/ta_ace2_37_jja_nh_jet_index_1979_2022.nc,22036,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/sh_djf_jet_index/ta_ace2_fixed_jja_sh_jet_index_1979_2022.nc,23122,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/sh_djf_jet_index/ta_ace2_fixed_djf_nh_jet_index_1979_2022.nc,23066,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/sh_djf_jet_index/ua_ace2_37_jja_nh_jet_index_1979_2022.nc,22142,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/sh_djf_jet_index/ua_ace2_37_djf_sh_jet_index_1979_2022.nc,22627,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/sh_djf_jet_index/ta_ace2_37_djf_sh_jet_index_1979_2022.nc,22516,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/sh_djf_jet_index/ua_ace2_37_djf_nh_jet_index_1979_2022.nc,23093,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/sh_djf_jet_index/ua_ace2_fixed_djf_nh_jet_index_1979_2022.nc,23900,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/ua_ace2_37_jetlatitude_djf_trend_clim_1981_2014.nc,78160,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/va_ngcm_annual_trend_clim_1981_2014.nc,13352151,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/va_ace2_37_jja_europe_vwind_eofs_1981_2014_eofs_pcs.nc,57599186,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/ua_ace2_37_jetspeed_djf_trend_clim_1981_2024.nc,78160,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/va_ngcm_jja_europe_vwind_eofs_1981_2014_eofs_pcs.nc,7328660,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/ua_ace2_fixed_jetspeed_djf_trend_clim_1981_2024.nc,78160,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/cache_v2trend_NGCM_jja_250hPa.npz,841,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/va_ace2_fixed_jja_europe_vwind_eofs_1981_2014_eofs_pcs.nc.BAD-no-plev-selection,2129123893,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/ta_ace2_37_jja_trend_clim_1981_2014.nc,10861672,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/va_ngcm_djf_trend_clim_1981_2014.nc,13352841,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/ua_ace2_37_jetspeed_jja_trend_clim_1981_2014.nc,78160,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/va_ngcm_jja_europe_vwind_eofs_1981_2014_global_proj.nc,7285421,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/ta_ngcm_jja_trend_clim_1981_2014.nc,3871059,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/domain_timeseries/ta_ace2_37_annual_domain_ts_1981_2014.nc,197847,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/domain_timeseries/ta_ace2_fixed_annual_domain_ts_1981_2014.nc,192799,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/domain_timeseries/ta_ngcm_annual_domain_ts_1981_2014.nc,382023,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/ua_ace2_37_jetlatitude_djf_trend_clim_1981_2024.nc,78160,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/va_ace2_37_jja_trend_clim_1981_2014.nc,3903315328,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/ta_ace2_37_djf_trend_clim_1981_2014.nc,9872199,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/ta_ace2_fixed_annual_trend_clim_1981_2014.nc,345276912,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/va_ace2_fixed_jja_europe_vwind_eofs_1981_2014_eofs_pcs.nc,57599186,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/va_ace2_fixed_jja_europe_vwind_eofs_1981_2014_global_proj.nc.BAD-no-plev-selection,2129082469,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/ta_ngcm_djf_trend_clim_1981_2014.nc,3871059,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/ua_ngcm_jetlatitude_djf_trend_clim_1981_2014.nc,11591,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/ua_ngcm_jja_trend_clim_1981_2014.nc,53667,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/regional_30_120E/ua_ace2_fixed_jja_regional30_120E_trend_1981_2014.nc,30210,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/regional_30_120E/compute_ace2_37_1981_2019.log,83,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/regional_30_120E/ua_ngcm37_jja_regional30_120E_trend_1981_2019.nc,20684,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/regional_30_120E/ua_ace2_fixed_jja_regional30_120E_trend_1981_2019.nc,30266,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/regional_30_120E/ua_ace2_37_jja_regional30_120E_trend_1981_2014.nc,30300,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/regional_30_120E/ua_ngcm37_jja_regional30_120E_trend_1981_2014.nc,20682,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/regional_30_120E/compute_ace2_fixed_1981_2019.log,89,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/regional_30_120E/slurm_ngcm37_combine_53310332.log,250,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/regional_30_120E/ua_ace2_37_jja_regional30_120E_trend_1981_2019.nc,30376,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/regional_30_120E/compute_ace2_37_1981_2014.log,83,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/regional_30_120E/compute_ace2_fixed_1981_2014.log,89,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/ua_ace2_37_djf_trend_clim_1981_2014.nc,354867328,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/ua_ngcm_jja_trend_clim_1981_2019.nc,53699,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/ua_ace2_37_jetspeed_djf_trend_clim_1981_2014.nc,78160,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/va_ace2_fixed_jja_europe_vwind_eofs_1981_2014_global_proj.nc,57555763,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/va_ngcm_jja_trend_clim_1981_2014.nc,13352151,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/ua_ngcm_jetspeed_jja_trend_clim_1981_2014.nc,11591,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/ua_ace2_37_jetlatitude_jja_trend_clim_1981_2014.nc,78160,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/ua_ngcm_jetlatitude_jja_trend_clim_1981_2014.nc,11591,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/ua_ngcm_jetspeed_djf_trend_clim_1981_2024.nc,11591,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/va_ace2_fixed_jja_trend_clim_1981_2014.nc,43484414,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/ua_ngcm_djf_trend_clim_1981_2014.nc,13352151,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/ua_ace2_37_jja_trend_clim_1981_2019.nc,106887,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/va_ace2_37_jja_europe_vwind_eofs_1981_2014_global_proj.nc,13363,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/ua_ace2_fixed_jetlatitude_djf_trend_clim_1981_2024.nc,78160,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/plev_trends/ua_ngcm_jetspeed_djf_trend_clim_1981_2014.nc,11591,NeuralGCM 37-member
+ClimTrendBench/main/data/plev_trends/ua_ace2_37_jja_trend_clim_1981_2014.nc,10861672,ACE2-ERA5 full forcing
+ClimTrendBench/main/data/plev_trends/ua_ngcm_jetlatitude_djf_trend_clim_1981_2024.nc,11591,NeuralGCM 37-member
+ClimTrendBench/main/data/wavetrain_series/ACE2_FIXED_W_jja_v250_1981_2014.nc,33481,ACE2-ERA5 fixed CO2
+ClimTrendBench/main/data/wavetrain_series/NGCM_W_jja_v250_1981_2014.nc,32841,NeuralGCM 37-member
+ClimTrendBench/main/data/wavetrain_series/ACE2_37_W_jja_v250_1981_2014.nc,31339,ACE2-ERA5 full forcing
+process_AI/data/ua_ace2.nc,43383170,ACE2-ERA5 full forcing
+process_AI/data/ta_ngcm.nc,15780974,NeuralGCM 37-member
+process_AI/data/ta_ace2.nc,43383170,ACE2-ERA5 full forcing
+process_AI/data/ta_ngcm_jja.nc,15430510,NeuralGCM 37-member
+process_AI/data/ta_ngcm_jja_test.nc,3950,NeuralGCM 37-member
+process_AI/data/ua_ngcm.nc,15780974,NeuralGCM 37-member
+process_AI/data/va_ngcm_jja.nc,15430510,NeuralGCM 37-member
+process_AI/data/va_ngcm.nc,15780974,NeuralGCM 37-member
+process_AI/data/old_ta_ace2.nc,42397482,ACE2-ERA5 full forcing
+process_AI/data/va_ace2.nc,43383170,ACE2-ERA5 full forcing
+process_AI/data/ua_ngcm_jja.nc,15430510,NeuralGCM 37-member
+process_AI/data/msf_ngcm_jja.nc,15430595,NeuralGCM 37-member
+aimip/data/main_trends/ta_ace2_37_itrend.nc,9871850,ACE2-ERA5 full forcing
+aimip/data/main_trends/ta_ace2_37_jja_itrend_1981_2020.nc,9871850,ACE2-ERA5 full forcing
+aimip/data/main_trends/ua_ace2_37_djf_itrend_1981_2020.nc,9871850,ACE2-ERA5 full forcing
+aimip/data/main_trends/va_ace2_37_trend_clim.nc,307819,ACE2-ERA5 full forcing
+aimip/data/main_trends/ua_ngcm_trend_clim.nc,116207,NeuralGCM 37-member
+aimip/data/main_trends/ta_ngcm_itrend.nc,3516462,NeuralGCM 37-member
+aimip/data/main_trends/va_ace2_37_djf_trend_clim_1981_2020.nc.partialDJF,307819,ACE2-ERA5 full forcing
+aimip/data/main_trends/ua_ace2_fixed_jja_trend_clim_1981_2020.nc,4585696,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/ta_ace2_37_djf_trend_clim_1981_2020.nc.partialDJF,307819,ACE2-ERA5 full forcing
+aimip/data/main_trends/psi_ngcm_jja_trend_clim_1981_2020.nc,125687,NeuralGCM 37-member
+aimip/data/main_trends/ua_ace2_37_djf_trend_clim_1981_2020.nc,4591059,ACE2-ERA5 full forcing
+aimip/data/main_trends/ta_ngcm_jja_trend_clim_1981_2020.nc,116207,NeuralGCM 37-member
+aimip/data/main_trends/va_ngcm_djf_trend_clim_1981_2020.nc,116207,NeuralGCM 37-member
+aimip/data/main_trends/ua_ngcm_jja_itrend_1981_2020.nc,3516462,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta_ngcm_djf_nh_domain_timeseries_1979_2023.nc,24558,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ua_ngcm_djf_nh_domain_timeseries_1979_2023.nc,24558,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta850_ace2_37_djf_tropical_timeseries_1981_2020.nc,17787,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/psi_ngcm_djf_nh_hadley_strength_timeseries_1981_2020.nc,23843,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta850_ace2_37_jja_tropical_timeseries_1981_2020.nc,17787,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/psi_ace2_37_djf_sh_hadley_strength_timeseries_1981_2020.nc,23843,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ta_ace2_37_jja_nh_domain_timeseries_1980_2022.nc,18302,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ua_ace2_37_djf_nh_domain_timeseries_1979_2022.nc,18450,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ua_ace2_37_djf_sh_domain_timeseries_1981_2020.nc,17146,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ua_ace2_37_djf_sh_domain_timeseries_1979_2022.nc,18450,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ua_ace2_fixed_jja_nh_domain_timeseries_1981_2020.nc,10952,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/domain_timeseries/psi_ace2_37_djf_sh_hadley_edge_timeseries_1981_2020.nc,23153,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ta850_ngcm_djf_tropical_timeseries_1979_2023.nc,24908,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta300_ngcm_jja_tropical_timeseries_1980_2023.nc,24612,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ua_ace2_37_jja_nh_domain_timeseries_1981_2020.nc,17146,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ua_ace2_fixed_djf_sh_domain_timeseries_1981_2020.nc,17896,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/domain_timeseries/psi_ace2_37_djf_nh_hadley_strength_timeseries_1981_2020.nc,23843,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ua_ace2_37_jja_sh_domain_timeseries_1980_2022.nc,18302,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ta_ngcm_jja_nh_domain_timeseries_1981_2020.nc,23066,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta850_ace2_fixed_djf_tropical_timeseries_1981_2020.nc,17630,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/domain_timeseries/ta850_ngcm_jja_tropical_timeseries_1980_2023.nc,24612,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta_ace2_37_djf_nh_domain_timeseries_1979_2022.nc,18450,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ta300_ngcm_djf_tropical_timeseries_1979_2023.nc,24908,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta300_ace2_fixed_djf_tropical_timeseries_1981_2020.nc,17630,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/domain_timeseries/ta_ace2_37_jja_sh_domain_timeseries_1981_2020.nc,17146,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/psi_ace2_37_jja_sh_hadley_edge_timeseries_1981_2020.nc,23153,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ta_ngcm_djf_sh_domain_timeseries_1981_2020.nc,23066,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta_ngcm_djf_sh_domain_timeseries_1979_2023.nc,24558,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta_ngcm_jja_sh_domain_timeseries_1980_2023.nc,24262,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta_ace2_37_djf_nh_domain_timeseries_1981_2020.nc,17146,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/psi_ngcm_djf_sh_hadley_edge_timeseries_1981_2020.nc,23153,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta850_ngcm_djf_tropical_timeseries_1981_2020.nc,23428,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta_ace2_37_djf_sh_domain_timeseries_1979_2022.nc,18450,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ta_ngcm_jja_nh_domain_timeseries_1980_2023.nc,24262,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/psi_ace2_37_jja_nh_hadley_edge_timeseries_1981_2020.nc,23153,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ua_ace2_37_djf_nh_domain_timeseries_1981_2020.nc,17146,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ta_ace2_37_jja_nh_domain_timeseries_1981_2020.nc,17146,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/psi_ace2_37_jja_nh_hadley_strength_timeseries_1981_2020.nc,23843,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ua_ngcm_jja_nh_domain_timeseries_1981_2020.nc,23066,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta_ngcm_jja_sh_domain_timeseries_1981_2020.nc,23066,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ua_ngcm_djf_nh_domain_timeseries_1981_2020.nc,23066,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta_ace2_fixed_jja_nh_domain_timeseries_1981_2020.nc,17720,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/domain_timeseries/ta_ngcm_djf_nh_domain_timeseries_1981_2020.nc,23066,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta_ace2_fixed_djf_nh_domain_timeseries_1981_2020.nc,17720,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/domain_timeseries/ua_ace2_37_jja_nh_domain_timeseries_1980_2022.nc,18302,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ua_ngcm_jja_sh_domain_timeseries_1980_2023.nc,24262,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta_ace2_37_djf_sh_domain_timeseries_1981_2020.nc,17146,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ta_ace2_fixed_djf_sh_domain_timeseries_1981_2020.nc,17720,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/domain_timeseries/ta_ace2_fixed_jja_sh_domain_timeseries_1981_2020.nc,17720,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/domain_timeseries/ta850_ngcm_jja_tropical_timeseries_1981_2020.nc,23428,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta850_ace2_fixed_jja_tropical_timeseries_1981_2020.nc,17630,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/domain_timeseries/ua_ngcm_djf_sh_domain_timeseries_1981_2020.nc,23066,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ua_ngcm_djf_sh_domain_timeseries_1979_2023.nc,24558,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta300_ngcm_jja_tropical_timeseries_1981_2020.nc,23428,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ua_ace2_37_jja_sh_domain_timeseries_1981_2020.nc,17146,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ta300_ace2_fixed_jja_tropical_timeseries_1981_2020.nc,17630,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/domain_timeseries/psi_ngcm_djf_sh_hadley_strength_timeseries_1981_2020.nc,23843,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ua_ngcm_jja_nh_domain_timeseries_1980_2023.nc,24262,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/psi_ace2_37_jja_sh_hadley_strength_timeseries_1981_2020.nc,23843,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/psi_ace2_37_djf_nh_hadley_edge_timeseries_1981_2020.nc,23153,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/ta_ace2_37_jja_sh_domain_timeseries_1980_2022.nc,18302,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/psi_ngcm_jja_nh_hadley_strength_timeseries_1981_2020.nc,23843,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta300_ace2_37_jja_tropical_timeseries_1981_2020.nc,17787,ACE2-ERA5 full forcing
+aimip/data/main_trends/domain_timeseries/psi_ngcm_djf_nh_hadley_edge_timeseries_1981_2020.nc,23153,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ua_ngcm_jja_sh_domain_timeseries_1981_2020.nc,23066,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ua_ace2_fixed_jja_sh_domain_timeseries_1981_2020.nc,17896,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/domain_timeseries/ua_ace2_fixed_djf_nh_domain_timeseries_1981_2020.nc,17896,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/domain_timeseries/ta300_ngcm_djf_tropical_timeseries_1981_2020.nc,23428,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/psi_ngcm_jja_sh_hadley_strength_timeseries_1981_2020.nc,23843,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/psi_ngcm_jja_sh_hadley_edge_timeseries_1981_2020.nc,23153,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/psi_ngcm_jja_nh_hadley_edge_timeseries_1981_2020.nc,23153,NeuralGCM 37-member
+aimip/data/main_trends/domain_timeseries/ta300_ace2_37_djf_tropical_timeseries_1981_2020.nc,17787,ACE2-ERA5 full forcing
+aimip/data/main_trends/ua_ace2_37_djf_trend_clim_1981_2020.nc.partialDJF,307819,ACE2-ERA5 full forcing
+aimip/data/main_trends/hus_NeuralGCM37_ann_aimip_trend_clim_1981_2014.nc,1639322,NeuralGCM 37-member
+aimip/data/main_trends/ta_ace2_fixed_jja_trend_clim_1981_2020.nc,4029098,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/ta_ngcm_trend_clim.nc,116207,NeuralGCM 37-member
+aimip/data/main_trends/ta_ngcm_djf_trend_clim_1981_2020.nc,116207,NeuralGCM 37-member
+aimip/data/main_trends/ua_ace2_fixed_djf_trend_clim_1981_2020.nc.partialDJF,4575347,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/va_ace2_fixed_jja_trend_clim_1981_2020.nc,4704891,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/ua_ace2_37_jja_trend_clim_1981_2020.nc,307819,ACE2-ERA5 full forcing
+aimip/data/main_trends/va_ace2_fixed_djf_trend_clim_1981_2014.nc.partialDJF,10861672,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/psi_ngcm_jja_itrend_1981_2020.nc,3516715,NeuralGCM 37-member
+aimip/data/main_trends/ua_ace2_fixed_djf_trend_clim_1981_2020.nc,4577664,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/ta_ace2_fixed_djf_trend_clim_1981_2014.nc,10568616,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/ua_ace2_37_trend_clim.nc,307819,ACE2-ERA5 full forcing
+aimip/data/main_trends/ua_ngcm_djf_trend_clim_1981_2020.nc,116207,NeuralGCM 37-member
+aimip/data/main_trends/ta_ngcm_jja_itrend_1981_2020.nc,3516462,NeuralGCM 37-member
+aimip/data/main_trends/psi_ace2_37_jja_trend_clim_1981_2020.nc,334461,ACE2-ERA5 full forcing
+aimip/data/main_trends/psi_ngcm_djf_trend_clim_1981_2020.nc,125687,NeuralGCM 37-member
+aimip/data/main_trends/ta_ace2_fixed_djf_trend_clim_1981_2020.nc.partialDJF,4039833,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/psi_ngcm_djf_itrend_1981_2020.nc,3516715,NeuralGCM 37-member
+aimip/data/main_trends/psi_ace2_37_djf_trend_clim_1981_2020.nc,334461,ACE2-ERA5 full forcing
+aimip/data/main_trends/va_ace2_fixed_djf_trend_clim_1981_2020.nc.partialDJF,4701476,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/va_ngcm_trend_clim.nc,116207,NeuralGCM 37-member
+aimip/data/main_trends/hus_NeuralGCM37_djf_aimip_trend_clim_1981_2014.nc,1650738,NeuralGCM 37-member
+aimip/data/main_trends/ua_ngcm_jja_trend_clim_1981_2020.nc,116207,NeuralGCM 37-member
+aimip/data/main_trends/ta_ace2_fixed_jja_trend_clim_1981_2020.nc.superseded-member-collapsed,307819,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/ua_ngcm_itrend.nc,3516462,NeuralGCM 37-member
+aimip/data/main_trends/ua_ace2_fixed_djf_trend_clim_1981_2014.nc.partialDJF,10861672,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/ta_ace2_fixed_djf_trend_clim_1981_2020.nc.superseded-member-collapsed,307819,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/va_ace2_37_jja_trend_clim_1981_2020.nc,307819,ACE2-ERA5 full forcing
+aimip/data/main_trends/ta_ngcm_djf_itrend_1981_2020.nc,3516462,NeuralGCM 37-member
+aimip/data/main_trends/ua_ace2_fixed_jja_trend_clim_1981_2014.nc,10861672,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/ua_ace2_37_jja_itrend_1981_2020.nc,9871850,ACE2-ERA5 full forcing
+aimip/data/main_trends/ta_ace2_fixed_jja_trend_clim_1981_2014.nc,10568616,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/ta_ace2_37_djf_trend_clim_1981_2020.nc,4141918,ACE2-ERA5 full forcing
+aimip/data/main_trends/ta_ace2_37_djf_itrend_1981_2020.nc,9871850,ACE2-ERA5 full forcing
+aimip/data/main_trends/va_ace2_fixed_jja_trend_clim_1981_2014.nc,10861672,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/va_ngcm_jja_trend_clim_1981_2020.nc,116207,NeuralGCM 37-member
+aimip/data/main_trends/ta_ace2_fixed_djf_trend_clim_1981_2020.nc,4039833,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/psi_ace2_37_djf_itrend_1981_2020.nc,9871979,ACE2-ERA5 full forcing
+aimip/data/main_trends/ta_ace2_37_jja_trend_clim_1981_2020.nc,307819,ACE2-ERA5 full forcing
+aimip/data/main_trends/ua_ace2_37_itrend.nc,9871850,ACE2-ERA5 full forcing
+aimip/data/main_trends/psi_ace2_37_jja_itrend_1981_2020.nc,9871979,ACE2-ERA5 full forcing
+aimip/data/main_trends/ta_ace2_fixed_djf_trend_clim_1981_2014.nc.partialDJF,10568616,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/ta_ace2_fixed_ann_trend_clim_1981_2014.nc,755853,ACE2-ERA5 fixed CO2
+aimip/data/main_trends/ua_ace2_37_jja_trend_clim_1981_2014.nc,9874456,ACE2-ERA5 full forcing
+aimip/data/main_trends/ta_ace2_37_trend_clim.nc,307819,ACE2-ERA5 full forcing
+aimip/data/main_trends/hus_ace2_37_ann_trend_clim_1981_2014.nc,4434219,ACE2-ERA5 full forcing
+aimip/data/main_trends/ua_ngcm_djf_itrend_1981_2020.nc,3516462,NeuralGCM 37-member

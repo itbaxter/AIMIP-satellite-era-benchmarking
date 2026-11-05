@@ -24,6 +24,7 @@ f1 members before calling the plotting script.
 | SI v250 trends | `plot_figS5_V200_trends.py`, `plot_figS5_V200_trends_best.py` | `python run_f1.py <script>` |
 | SI land/sea temperature maps | `plot_figS3_tas_land_sea_spatial.py` | `python plot_figS3_tas_land_sea_spatial.py` |
 | SI near-surface humidity maps | `plot_fig_huss_spatial_reordered.py` | `python plot_fig_huss_spatial_reordered.py` |
+| AIMIP download | `src/tools/aimip_sync.py` | see `docs/DATA.md` |
 | SI eddy momentum flux spectra | `src/CH07_trends/plot_eddy_co_spectra_v3.py` | run from `src/CH07_trends` |
 
 Numbers quoted in the text: `src/tools/kp2_p5_95_table_noMD_20261104.py` (pooled 5th-95th percentile ranges and
@@ -33,9 +34,10 @@ couplet ranges) and `fig4_corr_20261013.py` (jet-gradient correlations). Run the
 
 ## Inputs
 
-The scripts read preprocessed trend and time-series files and the raw AIMIP, CMIP6 and ERA5 data at the paths listed
-in `docs/DATA_PATHS.md`. Data sources are given in the paper's Open Research section. The preprocessing scripts that
-build the intermediate files are not yet included (see the to-do list).
+The processed fields of this study's own ensembles (ACE2-ERA5 full forcing and fixed CO2, NeuralGCM 37-member) are
+archived on Zenodo. AIMIP output is not redistributed: `src/tools/aimip_sync.py` downloads it from the DKRZ archive.
+CMIP6 and reanalysis data come from their providers. See `docs/DATA.md`; the paths the scripts read are listed in
+`docs/DATA_PATHS.md`. The preprocessing scripts that build the intermediate files are not yet included.
 
 ## Environment
 
