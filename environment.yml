@@ -1,0 +1,24 @@
+# Versions from the conda environment used to make the figures (midway3 genpy3, Python 3.12.11).
+# earth2grid, easygems and healpix were installed but report no version; pin them when the release is tested.
+name: aimip-trends
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.2.6
+  - scipy=1.16.0
+  - pandas=2.3.3
+  - xarray=2025.7.1
+  - matplotlib=3.10.5
+  - cartopy=0.25.0
+  - shapely=2.1.1
+  - regionmask=0.13.0
+  - xesmf=0.8.10
+  - healpy=1.19.0
+  - psutil=7.0.0
+  - netcdf4
+  - pip
+  - pip:
+      - earth2grid
+      - easygems
+      - healpix

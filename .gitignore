@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+# data and outputs are not part of the repository
+*.nc
+*.npz
+*.npy
+*.zarr/
+*.png
+*.pdf
+data/
+figures/
+logs/
