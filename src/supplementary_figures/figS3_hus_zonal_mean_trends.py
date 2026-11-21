@@ -38,11 +38,10 @@ mpl.rcParams["font.size"] = 10
 # ---------------------------------------------------------------------------
 
 DATA_DIR = os.path.join(
-    "/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends"
-    "/scripts/aimip/data/main_trends"
+    os.path.join(paths.AIMIP_DIR, "data/main_trends")
 )
 # Reordered ACE2 panel set -- see data/figures/reordered_panels/
-OUTPUT_DIR = "/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/ClimTrendBench/main/data/figures/reordered_panels"
+OUTPUT_DIR = os.path.join(paths.CTB_DIR, "data/figures/reordered_panels")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 START_YEAR = 1981

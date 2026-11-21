@@ -39,7 +39,7 @@ import fig3_tropical_humidity_t250 as f3
 
 BASE = paths.CTB_DIR
 SER = os.path.join(BASE, "data", "gill_series")
-SST_FILE = "/project/tas1/AIMIP/data/ERA5/sst/ERA5_sea_surface_temperature_mon_full_sfc_1940-2024.nc"
+SST_FILE = os.path.join(paths.AIMIP_RAW_DIR, "ERA5/sst/ERA5_sea_surface_temperature_mon_full_sfc_1940-2024.nc")
 SST_CACHE = os.path.join(SER, "era5_sst_nino34_1981_2014.npz")
 YRS = np.arange(1981, 2015)
 NY = 34

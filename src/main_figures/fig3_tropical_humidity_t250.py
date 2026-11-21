@@ -110,7 +110,7 @@ CHI2_95 = 5.991  # 95% contour of a 2-D Gaussian
 # panel e reanalysis markers (user, 2026-11-03; JRA-3Q thick plus 2026-11-04): MERRA-2 and JRA-3Q next to ERA5. q850 from
 # /project/tas1/itbaxter/aimip/tools/reanalysis_q850_tropical.py (same masks as this figure), T250 from
 # reanalysis_t250_tropical.py (full 20S-20N band, as t250 here).
-REAN_DIR = "/project/tas1/itbaxter/aimip/reanalysis_q850"
+REAN_DIR = paths.REANALYSIS_DIR
 REAN = {"merra2": dict(label="MERRA-2", marker="X", s=190, lw=0.5, ms=10),
         "jra3q": dict(label="JRA-3Q", marker="P", s=190, lw=0.5, ms=10)}
 

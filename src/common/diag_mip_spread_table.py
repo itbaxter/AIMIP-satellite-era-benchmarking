@@ -33,7 +33,7 @@ import plot_va_jja_pattern_corr as v
 import diag_within_model_spread as d
 
 BASE = paths.CTB_DIR
-SURF = "/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/aimip/data/surface_trends"
+SURF = os.path.join(paths.AIMIP_DIR, "data/surface_trends")
 DOM = os.path.join(BASE, "data/plev_trends/domain_timeseries")
 YRS = (1981, 2014)
 AIMIP = ["ACE2-ERA5", "NeuralGCM", "NeuralGCM-HRD", "MD-1p5", "ArchesWeather", "ArchesWeatherGen", "cBottle-1-3", "DLESyM"]

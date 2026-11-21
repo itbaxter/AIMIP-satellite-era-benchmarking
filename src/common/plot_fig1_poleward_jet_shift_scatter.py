@@ -44,7 +44,7 @@ def build_diverging_cmap(cmap_neg, cmap_pos):
 
 BASE_DIR = paths.CTB_DIR
 PARENT_DIR = os.path.dirname(BASE_DIR)  # scripts/aimip
-DATA_DIR = os.path.join("/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/aimip", "data", "main_trends")
+DATA_DIR = os.path.join(paths.AIMIP_DIR, "data", "main_trends")
 # Write into a separate subdirectory so the ace2_fixed versions never
 # overwrite the previously published figures in data/figures.
 # DJF products were rebuilt after the partial-season fix; keep these apart
@@ -56,7 +56,7 @@ OUTPUT_DIR = os.path.join(BASE_DIR, "data", "figures", "reordered_panels")
 # plev_trends tree, while the older baselines live in aimip/data/main_trends.
 # Search both, preferring the configured figure years in whichever tree has them.
 PLEV_TRENDS_DIR = os.path.join(
-    "/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/ClimTrendBench/main",
+    paths.CTB_DIR,
     "data",
     "plev_trends",
 )

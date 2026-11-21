@@ -1,32 +1,31 @@
-# Hard-coded paths in the released scripts
+# Input and output locations
 
-The scripts were run on the University of Chicago Midway3 cluster and read inputs from the paths below. To run them elsewhere, point these paths at local copies of the inputs (`src/common/paths.py` sets the data directory; these paths remain to be moved there).
+Every location that the scripts read from or write to is set in `src/common/paths.py`. No script contains an absolute
+path. Each setting can be overridden with an environment variable of the same name.
 
-| Path | Used in |
+| Setting | Environment variable | Default | Contents |
+|---|---|---|---|
+| `DATA_ROOT` | `AIMIP_TRENDS_DATA` | `data/` in this repository | the unpacked Zenodo archive (doi:10.5281/zenodo.24414264) |
+| `AIMIP_RAW_DIR` | `AIMIP_RAW_DIR` | `/project/tas1/AIMIP/data` | AIMIP submissions and the ERA5 files distributed with AIMIP |
+| `ACE2_RAW_DIR` | `ACE2_RAW_DIR` | `/project/tas1/ACE2-ERA5` | raw ACE2-ERA5 output |
+| `NGCM_RAW_DIR` | `NGCM_RAW_DIR` | `/project/tas1/climate_2.8_csp_pe` | raw NeuralGCM output |
+| `ARCHES_RAW_DIR` | `ARCHES_RAW_DIR` | `/project/tas1/itbaxter/aimip/arches_ensemble` | ArchesWeather members run by the authors |
+| `CMIP6_DIR` | `CMIP6_DIR` | `/project/tas1/itbaxter/for-tiffany` | CMIP6 AMIP and AMIP-piForcing output |
+| `REANALYSIS_DIR` | `REANALYSIS_DIR` | `/project/tas1/itbaxter/aimip/reanalysis_q850` | tropical-mean reanalysis series for Figure 3 |
+| `ERA5_DAILY_DIR` | `ERA5_DAILY_DIR` | `/project/tas1/itbaxter/aimip/benchmarking_ai_variability/Circulation-Benchmarking-AI-Emulators-data` | daily ERA5 250 hPa winds for Figure S4 |
+
+The defaults other than `DATA_ROOT` are the directories on the University of Chicago Midway3 cluster where the
+analysis was run. Subdirectories of `DATA_ROOT` (`CTB_DIR`, `AIMIP_DIR`, `AIMIP_V01_DIR`, `PROCESS_AI_DIR`, `QBO_DIR`,
+`EMFC_DIR`) follow the layout of the archive.
+
+The figure scripts read only `DATA_ROOT`, apart from these:
+
+| Script | Also reads |
 |---|---|
-| `/project/tas1/ACE2-ERA5/ACE2_37_full/plevs` | `common/compute_sh_djf_jet_index.py` |
-| `/project/tas1/ACE2-ERA5/ACE2_experiments/ACE2_rs2_co2_clima/plevs` | `common/compute_sh_djf_jet_index.py` |
-| `/project/tas1/AIMIP/data` | `ClimTrendBench/main/utils/variant_files.py` |
-| `/project/tas1/AIMIP/data/DLESyM/ta/Amon/v20260406` | `main_figures/fig2_tropical_temperature_profiles.py` |
-| `/project/tas1/AIMIP/data/ERA5/sst/ERA5_sea_surface_temperature_mon_full_sfc_1940-2024.nc` | `common/fig6_sst_panel.py` |
-| `/project/tas1/AIMIP/data/ERA5/va/ERA5_v_component_of_wind_mon_full_plev8_1940-2024.nc` | `main_figures/fig6_jja_wave_train.py` |
-| `/project/tas1/AIMIP/data/cBottle-1-3` | `common/compute_sh_djf_jet_index.py` |
-| `/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends` | `supplementary_figures/figS3_hus_zonal_mean_trends.py`, `supplementary_figures/figS2_huss_trend_maps.py` |
-| `/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/` | `common/compute_sh_djf_jet_index.py` |
-| `/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/data/ace2*u250.nc` | `supplementary_figures/figS4_emfc_cospectra.py` |
-| `/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/data/ngcm*u250.nc` | `supplementary_figures/figS4_emfc_cospectra.py` |
-| `/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/ClimTrendBench/main` | `common/plot_fig1_poleward_jet_shift_scatter.py`, `supplementary_figures/figS5_figS9_ta_ua_zonal_mean_trends.py`, `main_figures/fig2_tropical_temperature_profiles.py`, `supplementary_figures/figS6_va250_trend_maps.py`, `main_figures/fig3_tropical_humidity_t250.py`, `main_figures/fig1_land_temperature_trends.py` |
-| `/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/ClimTrendBench/main/data/figures/reordered_panels` | `supplementary_figures/figS3_hus_zonal_mean_trends.py`, `common/plot_fig6_streamfunction_reordered.py` |
-| `/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/ClimTrendBench/main/data/plev_trends/domain_timeseries` | `main_figures/fig2_tropical_temperature_profiles.py` |
-| `/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/aimip` | `common/plot_fig1_poleward_jet_shift_scatter.py`, `supplementary_figures/figS5_figS9_ta_ua_zonal_mean_trends.py` |
-| `/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/aimip/data/surface_trends` | `common/diag_mip_spread_table.py` |
-| `/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/process_AI/CH07-v2_DJFM_SH-per34yr.pdf` | `supplementary_figures/figS4_emfc_cospectra.py` |
-| `/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/process_AI/Figure_2-CH07-v2_SH.pdf` | `supplementary_figures/figS4_emfc_cospectra.py` |
-| `/project/tas1/itbaxter/aimip/benchmarking_ai_variability/Circulation-Benchmarking-AI-Emulators-data/era5/` | `supplementary_figures/figS4_emfc_cospectra.py` |
-| `/project/tas1/itbaxter/aimip/reanalysis_q850` | `main_figures/fig3_tropical_humidity_t250.py` |
-| `/project/tas1/itbaxter/for-tiffany/amip-piForcing/180x360` | `common/compute_sh_djf_jet_index.py` |
-| `/project/tas1/itbaxter/for-tiffany/amip/121x240/ua/ua_CMIP6_CESM2-WACCM_day_amip_1950-2016.nc` | `supplementary_figures/figS4_emfc_cospectra.py` |
-| `/project/tas1/itbaxter/for-tiffany/amip/180x360` | `common/compute_sh_djf_jet_index.py` |
-| `/scratch/midway2/itbaxter/NeuralGCM_Decadal_Simulations/plots/Figure_2-CH07-v2.png` | `supplementary_figures/figS4_emfc_cospectra.py` |
-| `/scratch/midway2/itbaxter/NeuralGCM_Decadal_Simulations/plots/Figure_2-RH91-v2.png` | `supplementary_figures/figS4_emfc_cospectra.py` |
-| `/scratch/midway2/itbaxter/NeuralGCM_Decadal_Simulations/scripts/circulation_variability/wavenumber_frequency/ace2/ace2_*_u250.nc` | `supplementary_figures/figS4_emfc_cospectra.py` |
+| `main_figures/fig2_tropical_temperature_profiles.py` | `AIMIP_RAW_DIR` (DLESyM `ta`) |
+| `main_figures/fig3_tropical_humidity_t250.py` | `REANALYSIS_DIR` |
+| `main_figures/fig6_jja_wave_train.py`, `common/fig6_sst_panel.py` | `AIMIP_RAW_DIR` (ERA5 `va` and SST) |
+| `common/compute_sh_djf_jet_index.py` | `ACE2_RAW_DIR`, `AIMIP_RAW_DIR`, `CMIP6_DIR` |
+| `common/utils/variant_files.py` | `AIMIP_RAW_DIR` |
+
+The scripts in `src/preprocessing/` read the raw output named in their docstrings and write into `DATA_ROOT`.

@@ -44,12 +44,10 @@ mpl.rcParams["hatch.linewidth"] = 0.5
 mpl.rcParams["hatch.color"]     = "gray"
 
 SURFACE_TRENDS_DIR = os.path.join(
-    "/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends"
-    "/scripts/aimip/data/surface_trends"
+    os.path.join(paths.AIMIP_DIR, "data/surface_trends")
 )
 OUTPUT_DIR = os.path.join(
-    "/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends"
-    "/scripts/ClimTrendBench/main/data/figures/ace2_fixed_djffix"
+    os.path.join(paths.CTB_DIR, "data/figures/ace2_fixed_djffix")
 )
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 

@@ -55,8 +55,7 @@ from utils.variant_files import unique_member_files, aimip_member_files  # 2026-
 
 BASE_DIR = paths.CTB_DIR
 OUT_DIR = os.path.join(BASE_DIR, "data", "sh_djf_jet_index")
-MAIN_TS_DIR = ("/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/"
-               "scripts/aimip/data/main_trends/domain_timeseries")
+MAIN_TS_DIR = (os.path.join(paths.AIMIP_DIR, "data/main_trends/domain_timeseries"))
 YEAR0, YEAR1 = 1979, 2022          # season years retained in output
 
 DOMAINS = {                        # (var, hemi): (band1, band2, layer hPa)
@@ -67,11 +66,11 @@ DOMAINS = {                        # (var, hemi): (band1, band2, layer hPa)
 }
 SEASON_MONTHS = {"djf": (12, 1, 2), "jja": (6, 7, 8)}
 
-ACE2_FULL = "/project/tas1/ACE2-ERA5/ACE2_37_full/plevs"
-ACE2_FIXED = "/project/tas1/ACE2-ERA5/ACE2_experiments/ACE2_rs2_co2_clima/plevs"
-PIF = "/project/tas1/itbaxter/for-tiffany/amip-piForcing/180x360"
-CBOT = "/project/tas1/AIMIP/data/cBottle-1-3"
-AMIP = "/project/tas1/itbaxter/for-tiffany/amip/180x360"
+ACE2_FULL = os.path.join(paths.ACE2_RAW_DIR, "ACE2_37_full/plevs")
+ACE2_FIXED = os.path.join(paths.ACE2_RAW_DIR, "ACE2_experiments/ACE2_rs2_co2_clima/plevs")
+PIF = os.path.join(paths.CMIP6_DIR, "amip-piForcing/180x360")
+CBOT = os.path.join(paths.AIMIP_RAW_DIR, "cBottle-1-3")
+AMIP = os.path.join(paths.CMIP6_DIR, "amip/180x360")
 SOURCES = {   # source: ({var: (glob, varname)}, level coord, scale to hPa)
     "ace2_37": (dict(ta=(f"{ACE2_FULL}/ta/*.nc", "T"), ua=(f"{ACE2_FULL}/ua/*.nc", "U")), "lev_p", 1.0),
     "ace2_fixed": (dict(ta=(f"{ACE2_FIXED}/ta/*.nc", "T"), ua=(f"{ACE2_FIXED}/ua/*.nc", "U")), "lev_p", 1.0),

@@ -5,9 +5,14 @@ ace2_37_qbo_u50_1981_2021.py. Input /project/tas1/ACE2-ERA5/ACE2_experiments/ACE
 ace2-era5.<IC>.ua_mon.plevs.nc (variable U on 37 pressure levels). Output
 /project/tas1/itbaxter/aimip/tools/ace2_co2clim5_qbo_u50_1981_2021.npz (keys ACE2-ERA5-fixedCO2|<IC>, 492 monthly
 values, and years)."""
+# Code-release layout: input and output locations in src/common/paths.py.
+import os as _os, sys as _sys  # noqa: E401
+_SRC_DIR = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+_sys.path.insert(0, _os.path.join(_SRC_DIR, "common"))
+import paths  # noqa: E402
 import glob, os
 import numpy as np, xarray as xr
-D = "/project/tas1/ACE2-ERA5/ACE2_experiments/ACE2_rs2_co2_clima/plevs/ua"
+D = os.path.join(paths.ACE2_RAW_DIR, "ACE2_experiments/ACE2_rs2_co2_clima/plevs/ua")
 files = sorted(glob.glob(f"{D}/ace2-era5.1980-*.ua_mon.plevs.nc"))[:5]
 out = {}
 for f in files:
@@ -21,5 +26,5 @@ for f in files:
     out[f"ACE2-ERA5-fixedCO2|{ic}"] = u.mean("lon").weighted(np.cos(np.deg2rad(u.lat))).mean("lat").values
     print(ic, float(out[f"ACE2-ERA5-fixedCO2|{ic}"].mean()), float(out[f"ACE2-ERA5-fixedCO2|{ic}"].std()))
 out["years"] = np.array([1981, 2021])
-np.savez("/project/tas1/itbaxter/aimip/tools/ace2_co2clim5_qbo_u50_1981_2021.npz", **out)
+np.savez(os.path.join(paths.QBO_DIR, "ace2_co2clim5_qbo_u50_1981_2021.npz"), **out)
 print("members", len(out) - 1)

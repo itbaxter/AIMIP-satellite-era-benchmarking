@@ -27,6 +27,11 @@ Runs on Midway3 next to the raw daily output (paths below).
 Run: python emfc_cospectra.py <source> [--test] [--end YEAR]   (--test: season 1990 only, *_test.nc; --end: seasons
 1981..YEAR written to <source>_DJFM_ch07_1981-YEAR.nc, added 2026-11-06)
 """
+# Code-release layout: input and output locations in src/common/paths.py.
+import os as _os, sys as _sys  # noqa: E401
+_SRC_DIR = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+_sys.path.insert(0, _os.path.join(_SRC_DIR, "common"))
+import paths  # noqa: E402
 import os
 import sys
 import time
@@ -41,11 +46,11 @@ SMOOTH_SIGMA = 15.0
 CMAX, NC = 60.0, 151                                  # angular phase speed grid -60..60 m/s, dc = 0.8 m/s
 CGRID = np.linspace(-CMAX, CMAX, NC)
 SEASONS = list(range(1981, 2015))
-LAT64 = xr.open_dataset("/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/CH07_trends/new/"
-                        "ngcm_DJFM_phase_speed_spectra.nc")["lat"].values
+# 64 Gaussian latitudes, south to north (identical, to 2e-13 deg, to the grid of the earlier spectra files)
+LAT64 = np.rad2deg(np.arcsin(np.polynomial.legendre.leggauss(64)[0]))
 LON128 = np.arange(128) * 2.8125
-OUT = "/project/tas1/itbaxter/aimip/sh_vt/ch07"
-B = "/project/tas1/itbaxter/aimip/benchmarking_ai_variability/Circulation-Benchmarking-AI-Emulators-data"
+OUT = paths.EMFC_DIR
+B = paths.ERA5_DAILY_DIR
 
 
 def season_days(Y):
@@ -81,7 +86,7 @@ def era5(seasons):
 
 
 def amip(seasons):
-    f = "/project/tas1/itbaxter/for-tiffany/amip/121x240/{v}/{v}_CMIP6_CESM2-WACCM_day_amip_1950-2016.nc"
+    f = os.path.join(paths.CMIP6_DIR, "amip/121x240/{v}/{v}_CMIP6_CESM2-WACCM_day_amip_1950-2016.nc")
     u = xr.open_dataset(f.format(v="ua"))["ua"].sel(plev=25000).squeeze()
     v = xr.open_dataset(f.format(v="va"))["va"].sel(plev=25000).squeeze()
     if u.time.dtype == object:
@@ -90,7 +95,7 @@ def amip(seasons):
         yield (Y,) + daily_from_da(u, v, Y)
 
 
-def ace2(seasons, run="/project/tas1/ACE2-ERA5/ACE2_37_full/1980-01-01"):
+def ace2(seasons, run=os.path.join(paths.ACE2_RAW_DIR, "ACE2_37_full/1980-01-01")):
     with netCDF4.Dataset(f"{run}/initial_condition.nc") as d:
         ak, bk = np.asarray(d["ak"][:], float), np.asarray(d["bk"][:], float)
     d = netCDF4.Dataset(f"{run}/autoregressive_predictions.nc")
@@ -120,14 +125,14 @@ def ace2(seasons, run="/project/tas1/ACE2-ERA5/ACE2_37_full/1980-01-01"):
 
 
 def ngcm(seasons):
-    z = xr.open_zarr("/project/tas1/climate_2.8_csp_pe/1980-01-01.zarr")
+    z = xr.open_zarr(os.path.join(paths.NGCM_RAW_DIR, "1980-01-01.zarr"))
     u = z["u_component_of_wind"].sel(level=250).rename(latitude="lat", longitude="lon").transpose("time", "lat", "lon")
     v = z["v_component_of_wind"].sel(level=250).rename(latitude="lat", longitude="lon").transpose("time", "lat", "lon")
     for Y in seasons:
         yield (Y,) + daily_from_da(u, v, Y)
 
 
-def arches(seasons, R="/project/tas1/itbaxter/aimip/arches_ensemble/mx4_m00"):
+def arches(seasons, R=os.path.join(paths.ARCHES_RAW_DIR, "mx4_m00")):
     for Y in seasons:
         ds = xr.concat([xr.open_dataset(f"{R}/daily_{y}.nc")[["ua250", "va250"]] for y in (Y - 1, Y)], "time")
         yield (Y,) + daily_from_da(ds["ua250"], ds["va250"], Y)
@@ -135,13 +140,13 @@ def arches(seasons, R="/project/tas1/itbaxter/aimip/arches_ensemble/mx4_m00"):
 
 def arches_gen(seasons):
     """ArchesWeatherGen-V2 member gen_m00 (DeltaAI job 3537038, started 2026-11-05; daily files relayed to Midway)."""
-    return arches(seasons, R="/project/tas1/itbaxter/aimip/arches_ensemble/gen_m00")
+    return arches(seasons, R=os.path.join(paths.ARCHES_RAW_DIR, "gen_m00"))
 
 
 def ace2_max(seasons):
     """ACE2-ERA5 (ACE2_37_full) member 1980-04-20, the member with the largest SH DJF jet-shift trend (6.96 m/s per
     34 yr, fig_sh_djf_jet_shift_ua_ta_violin_1981-2014.csv; added 2026-11-06)."""
-    return ace2(seasons, run="/project/tas1/ACE2-ERA5/ACE2_37_full/1980-04-20")
+    return ace2(seasons, run=os.path.join(paths.ACE2_RAW_DIR, "ACE2_37_full/1980-04-20"))
 
 
 READERS = dict(era5=era5, amip=amip, ace2=ace2, ngcm=ngcm, arches=arches, arches_gen=arches_gen, ace2_max=ace2_max)

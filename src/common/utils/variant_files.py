@@ -18,6 +18,9 @@ Files without a variant label (ERA5, pre-merged ensembles) pass through unchange
 never moved or modified; only the list of paths is filtered.
 """
 from __future__ import annotations
+import os as _os, sys as _sys  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))  # src/common, for paths.py
+import paths  # noqa: E402
 
 import os
 import re
@@ -153,7 +156,7 @@ def unique_member_files(files, context="", verbose=True, log=print):
     return out
 
 
-AIMIP_ROOT = "/project/tas1/AIMIP/data"
+AIMIP_ROOT = paths.AIMIP_RAW_DIR
 
 
 def aimip_member_files(source_id, variable, grid=None, root=AIMIP_ROOT, table="Amon"):

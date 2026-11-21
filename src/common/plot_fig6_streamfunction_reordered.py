@@ -39,7 +39,7 @@ mpl.rcParams['hatch.color'] = 'gray'
 BASE_DIR = paths.CTB_DIR
 DATA_DIR = os.path.join(BASE_DIR, "data", "monthly_streamfunction")
 # Reordered ACE2 panel set -- see data/figures/reordered_panels/
-OUTPUT_DIR = "/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/ClimTrendBench/main/data/figures/reordered_panels"
+OUTPUT_DIR = os.path.join(paths.CTB_DIR, "data/figures/reordered_panels")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 DIAG_NAME = "hsf250"

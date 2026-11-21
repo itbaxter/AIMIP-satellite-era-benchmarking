@@ -4,6 +4,11 @@ emulators that publish ua (same files as aimip_qbo_20261106.py), for the QBO tim
 qbo_u50_aimip_files.json.
 ERA5: /project/tas1/AIMIP/data/ERA5/ua/ERA5_u_component_of_wind_mon_full_plev8_1940-2024.nc (variable U, 0.25 deg).
 Output: /project/tas1/itbaxter/aimip/tools/aimip_qbo_u50_series_1980_2024.npz (keys <model>|<member>, 540 monthly values)."""
+# Code-release layout: input and output locations in src/common/paths.py.
+import os as _os, sys as _sys  # noqa: E401
+_SRC_DIR = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+_sys.path.insert(0, _os.path.join(_SRC_DIR, "common"))
+import paths  # noqa: E402
 import json
 import os
 import numpy as np
@@ -18,7 +23,7 @@ def index(u, yrs):
     return x
 
 out = {}
-e = xr.open_dataset("/project/tas1/AIMIP/data/ERA5/ua/ERA5_u_component_of_wind_mon_full_plev8_1940-2024.nc")
+e = xr.open_dataset(os.path.join(paths.AIMIP_RAW_DIR, "ERA5/ua/ERA5_u_component_of_wind_mon_full_plev8_1940-2024.nc"))
 yrs = np.array([t.year for t in e.indexes["time"]])
 out["ERA5|ERA5"] = index(e["U"].sel(plev=5000.0), yrs)
 print("ERA5 std %.2f mean %.2f" % (out["ERA5|ERA5"].std(), out["ERA5|ERA5"].mean()), flush=True)
@@ -30,5 +35,5 @@ for m, mems in d.items():
         yrs = np.array([t.year for t in ds.indexes["time"]])
         out[f"{m}|{mem}"] = index(u.isel({pn: int(np.argmin(np.abs(pv - 50)))}), yrs)
     print(m, len(mems), flush=True)
-np.savez("/project/tas1/itbaxter/aimip/tools/aimip_qbo_u50_series_1980_2024.npz", **out)
+np.savez(os.path.join(paths.QBO_DIR, "aimip_qbo_u50_series_1980_2024.npz"), **out)
 print("wrote")

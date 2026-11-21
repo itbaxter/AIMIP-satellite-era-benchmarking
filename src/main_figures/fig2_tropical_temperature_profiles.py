@@ -37,7 +37,7 @@ mpl.rcParams['font.size'] = 8
 # ============================================================================
 
 DATA_DIR = (
-    "/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts/ClimTrendBench/main/data/plev_trends/domain_timeseries"
+    os.path.join(paths.CTB_DIR, "data/plev_trends/domain_timeseries")
 )
 
 BASE_DIR = paths.CTB_DIR
@@ -187,7 +187,7 @@ VIOLIN_ORDER = [
 # give scrambled or inverted profiles, and puts 33.9% of cells in 20S-20N
 # against sin(20 deg)=34.2% expected for an equal-area grid.
 # HEALPix cells are equal area => UNWEIGHTED mean over selected cells.
-DLESYM_DIR = "/project/tas1/AIMIP/data/DLESyM/ta/Amon/v20260406"
+DLESYM_DIR = os.path.join(paths.AIMIP_RAW_DIR, "DLESyM/ta/Amon/v20260406")
 DLESYM_CACHE = os.path.join(BASE_DIR, "data", "figures", "dlesym_t850_trop_trend.json")
 
 

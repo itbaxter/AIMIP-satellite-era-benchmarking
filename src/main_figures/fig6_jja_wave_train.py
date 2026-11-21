@@ -92,7 +92,7 @@ def rms_amp(m):
     ok = np.isfinite(x)
     return float(np.sqrt(np.sum(w[ok] * x[ok] ** 2) / np.sum(w[ok])))
 
-ERA5_MON = "/project/tas1/AIMIP/data/ERA5/va/ERA5_v_component_of_wind_mon_full_plev8_1940-2024.nc"
+ERA5_MON = os.path.join(paths.AIMIP_RAW_DIR, "ERA5/va/ERA5_v_component_of_wind_mon_full_plev8_1940-2024.nc")
 SIG_CACHE = os.path.join(v.BASE, "data", "plev_trends", "va_era5_jja250_sig_1deg_1981_2014.npz")
 Q_FDR = 0.10
 CENTRES = [(56, -40), (56, 4), (60, 54), (48, 82)]   # (lat, lon) of ERA5 wave-train extrema
