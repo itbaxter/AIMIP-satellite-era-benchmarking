@@ -299,3 +299,5 @@ aimip/data/main_trends/ua_ace2_37_jja_trend_clim_1981_2014.nc,9874456,ACE2-ERA5 
 aimip/data/main_trends/ta_ace2_37_trend_clim.nc,307819,ACE2-ERA5 full forcing
 aimip/data/main_trends/hus_ace2_37_ann_trend_clim_1981_2014.nc,4434219,ACE2-ERA5 full forcing
 aimip/data/main_trends/ua_ngcm_djf_itrend_1981_2020.nc,3516462,NeuralGCM 37-member
+aimip_qbo/aimip_qbo_u50_series_1980_2024.npz,154592,AIMIP emulators and ERA5
+aimip_qbo/ace2_co2clim5_qbo_u50_1981_2021.npz,11570,ACE2-ERA5 fixed CO2

@@ -1,0 +1,261 @@
+{
+ "ACE2-1-ERA5": {
+  "r1i1p1f1": {
+   "std": 2.227250826998865,
+   "peak_months": 41.99999999999999,
+   "frac_20_40": 0.18600124999317236,
+   "mean_u": 1.8073055744171143,
+   "file": "/project/tas1/AIMIP/data/ACE2-1-ERA5/ua/Amon/ua_Amon_ACE2-ERA5_aimip_r1i1p1f1_gr_197810-202412.nc"
+  },
+  "r2i1p1f1": {
+   "std": 2.138700577442565,
+   "peak_months": 18.26086956521739,
+   "frac_20_40": 0.1992644529837612,
+   "mean_u": 1.8456710577011108,
+   "file": "/project/tas1/AIMIP/data/ACE2-1-ERA5/ua/Amon/ua_Amon_ACE2-ERA5_aimip_r2i1p1f1_gr_197810-202412.nc"
+  },
+  "r3i1p1f1": {
+   "std": 2.197069932568467,
+   "peak_months": 19.090909090909086,
+   "frac_20_40": 0.21470322100783698,
+   "mean_u": 2.2341814041137695,
+   "file": "/project/tas1/AIMIP/data/ACE2-1-ERA5/ua/Amon/ua_Amon_ACE2-ERA5_aimip_r3i1p1f1_gr_197810-202412.nc"
+  },
+  "r4i1p1f1": {
+   "std": 2.12046207153078,
+   "peak_months": 27.999999999999996,
+   "frac_20_40": 0.23394511301716686,
+   "mean_u": 1.5165125131607056,
+   "file": "/project/tas1/AIMIP/data/ACE2-1-ERA5/ua/Amon/ua_Amon_ACE2-ERA5_aimip_r4i1p1f1_gr_197810-202412.nc"
+  },
+  "r5i1p1f1": {
+   "std": 1.9492251074506892,
+   "peak_months": 59.999999999999986,
+   "frac_20_40": 0.17416091305031525,
+   "mean_u": 2.0747711658477783,
+   "file": "/project/tas1/AIMIP/data/ACE2-1-ERA5/ua/Amon/ua_Amon_ACE2-ERA5_aimip_r5i1p1f1_gr_197810-202412.nc"
+  }
+ },
+ "ArchesWeather-V2": {
+  "r1i1p1f1": {
+   "std": 1.6610267688514024,
+   "peak_months": 83.99999999999999,
+   "frac_20_40": 0.125956369127793,
+   "mean_u": 3.5342724015237277,
+   "file": "/project/tas1/AIMIP/data/ArchesWeather-V2/ua/Amon/unversioned/aimip-p4k/ua_Amon_ArchesWeather_aimip_r1i1p1f1_gn_197810-202501.nc"
+  },
+  "r2i1p1f1": {
+   "std": 1.8444737020411406,
+   "peak_months": 46.666666666666664,
+   "frac_20_40": 0.1700144151427199,
+   "mean_u": 3.561827412251874,
+   "file": "/project/tas1/AIMIP/data/ArchesWeather-V2/ua/Amon/unversioned/aimip-p4k/ua_Amon_ArchesWeather_aimip_r2i1p1f1_gn_197810-202501.nc"
+  },
+  "r3i1p1f1": {
+   "std": 5.342795163988654,
+   "peak_months": 419.99999999999994,
+   "frac_20_40": 0.13388299842077292,
+   "mean_u": -3.333508991344739,
+   "file": "/project/tas1/AIMIP/data/ArchesWeather-V2/ua/Amon/ua_Amon_ArchesWeather_aimip_r3i1p1f1_gn_197810-202501.nc"
+  },
+  "r4i1p1f1": {
+   "std": 1.6278358055750621,
+   "peak_months": 52.49999999999999,
+   "frac_20_40": 0.20284458789554685,
+   "mean_u": 3.6238672014445945,
+   "file": "/project/tas1/AIMIP/data/ArchesWeather-V2/ua/Amon/unversioned/aimip-p4k/ua_Amon_ArchesWeather_aimip_r4i1p1f1_gn_197810-202501.nc"
+  },
+  "r5i1p1f1": {
+   "std": 1.9220365472684497,
+   "peak_months": 59.999999999999986,
+   "frac_20_40": 0.19029666070753454,
+   "mean_u": 3.428190721272356,
+   "file": "/project/tas1/AIMIP/data/ArchesWeather-V2/ua/Amon/unversioned/aimip-p4k/ua_Amon_ArchesWeather_aimip_r5i1p1f1_gn_197810-202501.nc"
+  }
+ },
+ "ArchesWeatherGen-V2": {
+  "r1i1p1f1": {
+   "std": 3.6114460948466456,
+   "peak_months": 46.666666666666664,
+   "frac_20_40": 0.07476890543555852,
+   "mean_u": -5.8915556670259415,
+   "file": "/project/tas1/AIMIP/data/ArchesWeatherGen-V2/ua/Amon/ua_Amon_ArchesWeatherGen_aimip_r1i1p1f1_gn_197810-202501.nc"
+  },
+  "r2i1p1f1": {
+   "std": 2.779156406227892,
+   "peak_months": 46.666666666666664,
+   "frac_20_40": 0.21761450324893972,
+   "mean_u": -5.985829826969265,
+   "file": "/project/tas1/AIMIP/data/ArchesWeatherGen-V2/ua/Amon/ua_Amon_ArchesWeatherGen_aimip_r2i1p1f1_gn_197810-202501.nc"
+  },
+  "r3i1p1f1": {
+   "std": 3.3332291309615707,
+   "peak_months": 46.666666666666664,
+   "frac_20_40": 0.3436180551550364,
+   "mean_u": -5.896730825765754,
+   "file": "/project/tas1/AIMIP/data/ArchesWeatherGen-V2/ua/Amon/ua_Amon_ArchesWeatherGen_aimip_r3i1p1f1_gn_197810-202501.nc"
+  },
+  "r4i1p1f1": {
+   "std": 5.297153676649728,
+   "peak_months": 46.666666666666664,
+   "frac_20_40": 0.08780647948692641,
+   "mean_u": -5.507073906378629,
+   "file": "/project/tas1/AIMIP/data/ArchesWeatherGen-V2/ua/Amon/ua_Amon_ArchesWeatherGen_aimip_r4i1p1f1_gn_197810-202501.nc"
+  },
+  "r5i1p1f1": {
+   "std": 5.072828406738905,
+   "peak_months": 419.99999999999994,
+   "frac_20_40": 0.07279031203793185,
+   "mean_u": -3.938770337381539,
+   "file": "/project/tas1/AIMIP/data/ArchesWeatherGen-V2/ua/Amon/ua_Amon_ArchesWeatherGen_aimip_r5i1p1f1_gn_197810-202501.nc"
+  }
+ },
+ "MD-1p5": {
+  "r1i1p1f1": {
+   "std": 1.8985768709351403,
+   "peak_months": 52.49999999999999,
+   "frac_20_40": 0.35712465235974883,
+   "mean_u": -20.115049252768777,
+   "file": "/project/tas1/AIMIP/data/MD-1p5/ua/Amon/v20251217/ua_Amon_MD-1p5_aimip_r1i1p1f1_gr_197810-202412.nc"
+  },
+  "r2i1p1f1": {
+   "std": 2.040941093137367,
+   "peak_months": 41.99999999999999,
+   "frac_20_40": 0.1740360072679793,
+   "mean_u": -20.282540471868312,
+   "file": "/project/tas1/AIMIP/data/MD-1p5/ua/Amon/v20251217/ua_Amon_MD-1p5_aimip_r2i1p1f1_gr_197810-202412.nc"
+  },
+  "r3i1p1f1": {
+   "std": 1.8815876584696596,
+   "peak_months": 59.999999999999986,
+   "frac_20_40": 0.3146468997284059,
+   "mean_u": -20.128051920759425,
+   "file": "/project/tas1/AIMIP/data/MD-1p5/ua/Amon/v20251217/ua_Amon_MD-1p5_aimip_r3i1p1f1_gr_197810-202412.nc"
+  },
+  "r4i1p1f1": {
+   "std": 1.974414119154316,
+   "peak_months": 38.18181818181817,
+   "frac_20_40": 0.35515485901219285,
+   "mean_u": -19.962900111575088,
+   "file": "/project/tas1/AIMIP/data/MD-1p5/ua/Amon/v20251217/ua_Amon_MD-1p5_aimip_r4i1p1f1_gr_197810-202412.nc"
+  },
+  "r5i1p1f1": {
+   "std": 1.822016539961459,
+   "peak_months": 35.0,
+   "frac_20_40": 0.35965769996802793,
+   "mean_u": -19.93914429133633,
+   "file": "/project/tas1/AIMIP/data/MD-1p5/ua/Amon/v20251217/ua_Amon_MD-1p5_aimip_r5i1p1f1_gr_197810-202412.nc"
+  }
+ },
+ "NeuralGCM": {
+  "r1i1p1f1": {
+   "std": 7.314787999801778,
+   "peak_months": 27.999999999999996,
+   "frac_20_40": 0.2917702754753812,
+   "mean_u": -20.37425119965005,
+   "file": "/project/tas1/AIMIP/data/NeuralGCM/ua/Amon/v20260304/ua_Amon_NeuralGCM_aimip_r1i1p1f1_gn_197810-202412.nc"
+  },
+  "r2i1p1f1": {
+   "std": 9.264087226231421,
+   "peak_months": 46.666666666666664,
+   "frac_20_40": 0.3025756259706264,
+   "mean_u": -19.275315998888626,
+   "file": "/project/tas1/AIMIP/data/NeuralGCM/ua/Amon/v20260304/ua_Amon_NeuralGCM_aimip_r2i1p1f1_gn_197810-202412.nc"
+  },
+  "r3i1p1f1": {
+   "std": 7.917101805524925,
+   "peak_months": 23.333333333333332,
+   "frac_20_40": 0.29721003439151217,
+   "mean_u": -20.105586869199637,
+   "file": "/project/tas1/AIMIP/data/NeuralGCM/ua/Amon/v20260304/ua_Amon_NeuralGCM_aimip_r3i1p1f1_gn_197810-202412.nc"
+  },
+  "r4i1p1f1": {
+   "std": 7.352923276303069,
+   "peak_months": 24.705882352941174,
+   "frac_20_40": 0.37276157192352516,
+   "mean_u": -21.922013963039596,
+   "file": "/project/tas1/AIMIP/data/NeuralGCM/ua/Amon/v20260304/ua_Amon_NeuralGCM_aimip_r4i1p1f1_gn_197810-202412.nc"
+  },
+  "r5i1p1f1": {
+   "std": 8.12801705163062,
+   "peak_months": 19.090909090909086,
+   "frac_20_40": 0.2778780476997551,
+   "mean_u": -18.981892151428706,
+   "file": "/project/tas1/AIMIP/data/NeuralGCM/ua/Amon/v20260304/ua_Amon_NeuralGCM_aimip_r5i1p1f1_gn_197810-202412.nc"
+  }
+ },
+ "NeuralGCM-HRD": {
+  "r1i1p1f1": {
+   "std": 8.123533692643129,
+   "peak_months": 27.999999999999996,
+   "frac_20_40": 0.2794559618126867,
+   "mean_u": -20.604914658408198,
+   "file": "/project/tas1/AIMIP/data/NeuralGCM-HRD/ua/Amon/v20260312/ua_Amon_NeuralGCM-HRD_aimip_r1i1p1f1_gn_197810-202412.nc"
+  },
+  "r2i1p1f1": {
+   "std": 10.17109775832974,
+   "peak_months": 46.666666666666664,
+   "frac_20_40": 0.29827684724217113,
+   "mean_u": -19.580680140295314,
+   "file": "/project/tas1/AIMIP/data/NeuralGCM-HRD/ua/Amon/v20260304/ua_Amon_NeuralGCM-HRD_aimip_r2i1p1f1_gn_197810-202412.nc"
+  },
+  "r3i1p1f1": {
+   "std": 8.680194813056403,
+   "peak_months": 23.333333333333332,
+   "frac_20_40": 0.3091487473720463,
+   "mean_u": -20.465612307441482,
+   "file": "/project/tas1/AIMIP/data/NeuralGCM-HRD/ua/Amon/v20260304/ua_Amon_NeuralGCM-HRD_aimip_r3i1p1f1_gn_197810-202412.nc"
+  },
+  "r4i1p1f1": {
+   "std": 8.15184898411702,
+   "peak_months": 24.705882352941174,
+   "frac_20_40": 0.3789380776075664,
+   "mean_u": -22.609388849718208,
+   "file": "/project/tas1/AIMIP/data/NeuralGCM-HRD/ua/Amon/v20260304/ua_Amon_NeuralGCM-HRD_aimip_r4i1p1f1_gn_197810-202412.nc"
+  },
+  "r5i1p1f1": {
+   "std": 9.046028170009027,
+   "peak_months": 19.090909090909086,
+   "frac_20_40": 0.27661884302023987,
+   "mean_u": -20.127921871256664,
+   "file": "/project/tas1/AIMIP/data/NeuralGCM-HRD/ua/Amon/v20260304/ua_Amon_NeuralGCM-HRD_aimip_r5i1p1f1_gn_197810-202412.nc"
+  }
+ },
+ "cBottle-1-3": {
+  "r1i1p1f1": {
+   "std": 9.4941851416107,
+   "peak_months": 27.999999999999996,
+   "frac_20_40": 0.8178396934162113,
+   "mean_u": -3.8685205547407806,
+   "file": "/project/tas1/AIMIP/data/cBottle-1-3/ua/Amon/ua_Amon_cBottle-1-3_aimip_r1i1p1f1_gr_197810-202412.nc"
+  },
+  "r1i1p2f1": {
+   "std": 9.548545692955477,
+   "peak_months": 27.999999999999996,
+   "frac_20_40": 0.8121870157113882,
+   "mean_u": -0.6213733510927628,
+   "file": "/project/tas1/AIMIP/data/cBottle-1-3/ua/Amon/ua_Amon_cBottle-1-3_aimip_r1i1p2f1_gr_197810-202412.nc"
+  },
+  "r1i1p3f1": {
+   "std": 9.27072976432096,
+   "peak_months": 27.999999999999996,
+   "frac_20_40": 0.8052643351935487,
+   "mean_u": -2.411305965693953,
+   "file": "/project/tas1/AIMIP/data/cBottle-1-3/ua/Amon/ua_Amon_cBottle-1-3_aimip_r1i1p3f1_gr_197810-202412.nc"
+  },
+  "r1i1p4f1": {
+   "std": 9.758849625900828,
+   "peak_months": 27.999999999999996,
+   "frac_20_40": 0.8174003821234461,
+   "mean_u": -2.9107030606585544,
+   "file": "/project/tas1/AIMIP/data/cBottle-1-3/ua/Amon/ua_Amon_cBottle-1-3_aimip_r1i1p4f1_gr_197810-202412.nc"
+  },
+  "r1i1p5f1": {
+   "std": 9.763465195257588,
+   "peak_months": 27.999999999999996,
+   "frac_20_40": 0.8186648625331678,
+   "mean_u": -2.895656525025538,
+   "file": "/project/tas1/AIMIP/data/cBottle-1-3/ua/Amon/ua_Amon_cBottle-1-3_aimip_r1i1p5f1_gr_197810-202412.nc"
+  }
+ }
+}

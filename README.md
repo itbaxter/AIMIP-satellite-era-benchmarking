@@ -15,6 +15,7 @@ the Supporting Information.
 | `src/common/` | shared modules: trend significance, pattern correlation, palette, member filters, jet and stratospheric indices, `paths.py` |
 | `src/text_numbers/` | scripts that print the numbers quoted in the text |
 | `src/data_download/` | `aimip_sync.py`, which mirrors the AIMIP archive |
+| `src/preprocessing/` | scripts that build intermediate series from the raw model output (so far the QBO index) |
 | `manuscript/` | arXiv version of the paper (source, figures, PDF) |
 | `manuscript/supplementary/` | Supporting Information (source, figures, PDF) |
 | `docs/` | data description, list of hard-coded input paths, Zenodo manifest |
@@ -46,7 +47,7 @@ restricts AMIP to f1 members before calling a plotting script, for example
 | 2 Tropical temperature profiles | `main_figures/fig2_tropical_temperature_profiles.py` | run through `run_f1.py`, `--with-dlesym` |
 | 3 Tropical humidity and 250 hPa temperature | `main_figures/fig3_tropical_humidity_t250.py` | `q850_ocean --ellipses` |
 | 4 SH DJF jet shift, gradient and stratosphere | `main_figures/fig4_sh_jet_shift.py` | see the docstring |
-| 5 QBO | not yet included | |
+| 5 QBO | `main_figures/fig5_qbo_u50.py` | inputs from `src/preprocessing/qbo_u50_*.py` |
 | 6 JJA wave train | `main_figures/fig6_jja_wave_train.py` | `--waf` |
 | 7 Matsuno-Gill couplet | `main_figures/fig7_matsuno_gill.py` | `--raw --ab` |
 | S1 Near-surface temperature maps | `supplementary_figures/figS1_tas_trend_maps.py` | |
@@ -88,7 +89,7 @@ palette used by `aimip_palette.py`.
 
 ## To do before release
 
-- [ ] Add the QBO figure script (Figure 5) and the current version of the eddy co-spectra script (Figure S4).
+- [ ] Add the current version of the eddy co-spectra script (Figure S4).
 - [ ] Bring three scripts up to date with the Midway3 copies (`aimip_palette.py`, `fig3_tropical_humidity_t250.py`,
       `fig1_land_temperature_trends.py`).
 - [ ] Add the preprocessing scripts that build the intermediate trend and time-series files.
