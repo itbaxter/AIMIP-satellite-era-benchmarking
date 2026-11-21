@@ -301,3 +301,9 @@ aimip/data/main_trends/hus_ace2_37_ann_trend_clim_1981_2014.nc,4434219,ACE2-ERA5
 aimip/data/main_trends/ua_ngcm_djf_itrend_1981_2020.nc,3516462,NeuralGCM 37-member
 aimip_qbo/aimip_qbo_u50_series_1980_2024.npz,154592,AIMIP emulators and ERA5
 aimip_qbo/ace2_co2clim5_qbo_u50_1981_2021.npz,11570,ACE2-ERA5 fixed CO2
+emfc_cospectra/era5_DJFM_ch07.nc,2692712,EMFC co-spectra
+emfc_cospectra/amip_DJFM_ch07.nc,2692712,EMFC co-spectra
+emfc_cospectra/ace2_DJFM_ch07.nc,2692712,EMFC co-spectra
+emfc_cospectra/ngcm_DJFM_ch07.nc,2692712,EMFC co-spectra
+emfc_cospectra/arches_DJFM_ch07.nc,2692714,EMFC co-spectra
+emfc_cospectra/arches_gen_DJFM_ch07.nc,2692718,EMFC co-spectra

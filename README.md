@@ -22,7 +22,7 @@ Made by `src/main_figures/fig1_land_temperature_trends.py`.
 | `src/common/` | shared modules: trend significance, pattern correlation, palette, member filters, jet and stratospheric indices, `paths.py` |
 | `src/text_numbers/` | scripts that print the numbers quoted in the text |
 | `src/data_download/` | `aimip_sync.py`, which mirrors the AIMIP archive |
-| `src/preprocessing/` | scripts that build intermediate series from the raw model output (so far the QBO index) |
+| `src/preprocessing/` | scripts that build intermediate series from the raw model output (the QBO index and the eddy momentum flux co-spectra) |
 | `manuscript/` | arXiv version of the paper (source, figures, PDF) |
 | `manuscript/supplementary/` | Supporting Information (source, figures, PDF) |
 | `docs/` | data description, list of hard-coded input paths, Zenodo manifest |
@@ -60,7 +60,7 @@ restricts AMIP to f1 members before calling a plotting script, for example
 | S1 Near-surface temperature maps | `supplementary_figures/figS1_tas_trend_maps.py` | |
 | S2 Near-surface humidity maps | `supplementary_figures/figS2_huss_trend_maps.py` | |
 | S3 Zonal-mean specific humidity | `supplementary_figures/figS3_hus_zonal_mean_trends.py` | run through `run_f1.py` |
-| S4 Eddy momentum flux co-spectra | `supplementary_figures/figS4_emfc_cospectra.py` | earlier version; writes `CH07-v2_DJFM_SH-per34yr.pdf` |
+| S4 Eddy momentum flux co-spectra | `supplementary_figures/figS4_emfc_cospectra.py` | inputs from `src/preprocessing/emfc_cospectra.py` |
 | S5, S9 Zonal-mean temperature and zonal wind | `supplementary_figures/figS5_figS9_ta_ua_zonal_mean_trends.py` | run through `run_f1.py` |
 | S6 JJA 250 hPa meridional wind maps | `supplementary_figures/figS6_va250_trend_maps.py` | run through `run_f1.py` |
 | S7 As S6, best member | `supplementary_figures/figS7_va250_trend_maps_best_member.py` | run through `run_f1.py` |
@@ -96,9 +96,6 @@ palette used by `aimip_palette.py`.
 
 ## To do before release
 
-- [ ] Add the current version of the eddy co-spectra script (Figure S4).
-- [ ] Bring three scripts up to date with the Midway3 copies (`aimip_palette.py`, `fig3_tropical_humidity_t250.py`,
-      `fig1_land_temperature_trends.py`).
 - [ ] Add the preprocessing scripts that build the intermediate trend and time-series files.
 - [ ] Move the remaining absolute input paths in `docs/DATA_PATHS.md` into `src/common/paths.py`.
 

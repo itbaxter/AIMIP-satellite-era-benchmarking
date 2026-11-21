@@ -399,7 +399,8 @@ def main():
                   f"q={mu[0]:+.3f} T={mu[1]:+.3f}; sd q={np.sqrt(cov[0, 0]):.3f} T={np.sqrt(cov[1, 1]):.3f}; "
                   f"ellipse area {np.pi * np.sqrt(np.linalg.det(cov)) * CHI2_95:.4f}")
         # not drawn: the same ellipse statistics for the wider pools, for the text
-        for name, keys in (("AIMIP incl. MD-1p5", [k for k in AIMIP_POOL + ["MD-1p5"] if k in data]),
+        for name, keys in (("AMIP only", [k for k in ("amip",) if k in data]),
+                           ("AIMIP incl. MD-1p5", [k for k in AIMIP_POOL + ["MD-1p5"] if k in data]),
                            ("all AI runs (old dashed ellipse)", [k for k in SCATTER_ORDER if k in data and k not in PHYS_KEYS])):
             px, py, w = group_points(keys, xs, ys, labels)
             mu, cov = weighted_cov(px, py, w)

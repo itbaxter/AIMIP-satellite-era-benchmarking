@@ -1014,14 +1014,17 @@ def main():
     ax1 = fig.add_subplot(gs[1, 1])
     for name, d in timeseries.items():
         if name in ['era5', 'ArchesWeather', 'ArchesWeatherGen', 'cBottle-1-3', 'DLESyM', 'MD-1p5']:
+            # cBottle-1-3 (training-period overfitting) and the ArchesWeather jumps are drawn above the other models, ERA5 on top;
+            # MD-1p5 and DLESyM sit behind, thinner and fainter.
             zorder_lib = {
-                'ArchesWeather': 8,
-                'ArchesWeatherGen': 9,
-                'cBottle-1-3': 7,
+                'ArchesWeather': 11,
+                'ArchesWeatherGen': 12,
+                'cBottle-1-3': 13,
                 'DLESyM': 6,
                 'MD-1p5': 5,
-                'era5': 10,
+                'era5': 14,
                 }
+            back = name in ('DLESyM', 'MD-1p5')
             if name == 'ace2_37' or name == 'ace2':
                 d = d.sel(time=slice(1980,2021))
             elif name == 'DLESyM':
@@ -1035,15 +1038,15 @@ def main():
             land_clim = d["land_mean"].sel(time=slice(1980,1999)).mean('time')
             land = land - land_clim
             if name == "era5":
-                ax1.plot(years, land, color="k", lw=2.2, zorder=10, label="ERA5")
+                ax1.plot(years, land, color="k", lw=2.2, zorder=14, label="ERA5")
             else:
                 color = MODEL_COLORS2.get(name, "0.5")
                 for i in range(d["member_id"].size):
                     ax1.plot(years, land.isel(member_id=i), color=color, 
-                             lw=1.2, 
+                             lw=0.8 if back else 1.2, 
                              zorder = zorder_lib.get(name, 5),
                              label = labels_ts.get(name, name) if i == 0 else None,
-                             alpha=0.9)
+                             alpha=0.45 if back else 0.95)
         else:
             continue
 
@@ -1058,11 +1061,17 @@ def main():
     # leg1 = ax1.legend(handles[:3], panel_labels[:3], ncol=2, fontsize=7, frameon=False, loc="upper left")
     # ax1.add_artist(leg1)
     # ax1.legend(handles[3:], panel_labels[3:], ncol=2, fontsize=7, frameon=False, loc="lower right")
-    ax1.legend(ncol=2, fontsize=8, 
-               frameon=True, facecolor='white',
-               framealpha=0.85,
-               edgecolor='white', 
-                handlelength=0.9, loc='lower right')
+    h, l = ax1.get_legend_handles_labels()
+    # Two legends: ERA5 and cBottle-1-3 in the empty upper left, the other four in the
+    # empty lower right, both above the lines.
+    top = ['ERA5', labels_ts.get('cBottle-1-3', 'cBottle-1-3')]
+    rest = [labels_ts.get(k, k) for k in ('ArchesWeather', 'ArchesWeatherGen', 'MD-1p5', 'DLESyM')]
+    kw = dict(fontsize=8, frameon=True, facecolor='white', framealpha=0.85, edgecolor='white', handlelength=0.9)
+    leg_top = ax1.legend([h[l.index(x)] for x in top if x in l], [x for x in top if x in l], ncol=1, loc='upper left', **kw)
+    leg_top.set_zorder(20)
+    ax1.add_artist(leg_top)
+    leg_d = ax1.legend([h[l.index(x)] for x in rest if x in l], [x for x in rest if x in l], ncol=2, loc='lower right', **kw)
+    leg_d.set_zorder(20)
     ax1.text(-0.13, 1.05, "d", transform=ax1.transAxes, fontsize=13, weight="bold")
 
     ax3 = fig.add_subplot(gs[2, :])
