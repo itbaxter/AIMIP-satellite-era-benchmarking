@@ -3,7 +3,7 @@
 ## Archived on Zenodo (this study's own simulations)
 
 Only the ensembles run for this study are archived: ACE2-ERA5 with full forcing (37 members), ACE2-ERA5 with fixed
-CO2 (36 members) and NeuralGCM (37 members). The archive holds the processed fields that the figure and statistics
+CO2 (37 members) and NeuralGCM (37 members). The archive holds the processed fields that the figure and statistics
 scripts read, not the raw model output: the raw pressure-level output is about 7.3 TB (ACE2-ERA5 full forcing) and
 1.2 TB (fixed CO2), too large for a Zenodo record. `zenodo_manifest.csv` lists every file (path relative to the
 scripts directory on Midway3, size in bytes, ensemble):
