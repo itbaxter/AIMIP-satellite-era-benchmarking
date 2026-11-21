@@ -32,6 +32,8 @@ body = re.sub(r"\\cite<([^>]*)>\{", lambda m: "\\citep[" + m.group(1) + "][]{", 
 body = re.sub(r"\\citeA\{", r"\\citet{", body)
 body = re.sub(r"\\citeNP\{", r"\\citealp{", body)
 body = re.sub(r"\\citeyearNP\{", r"\\citeyear{", body)
+# hyperref reads a bare # in a \url nested inside \mbox as a macro parameter; escape it for this build only.
+body = re.sub(r"(\\mbox\{\\url\{[^}]*?)(?<!\\)#", r"\1\\#", body)
 body = re.sub(r"\\cite\{", r"\\citep{", body)
 # apacite citations inside a caption are fragile under the article class.
 body = "\n".join(re.sub(r"(?<!\\protect)\\cite", r"\\protect\\cite", l) if "\\caption{" in l else l
