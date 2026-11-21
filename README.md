@@ -22,7 +22,7 @@ Made by `src/main_figures/fig1_land_temperature_trends.py`.
 | `src/common/` | shared modules: trend significance, pattern correlation, palette, member filters, jet and stratospheric indices, `paths.py` |
 | `src/text_numbers/` | scripts that print the numbers quoted in the text |
 | `src/data_download/` | `aimip_sync.py`, which mirrors the AIMIP archive |
-| `src/preprocessing/` | scripts that build intermediate series from the raw model output (the QBO index and the eddy momentum flux co-spectra) |
+| `src/preprocessing/` | scripts that build the archived intermediate files from the raw output; index in `src/preprocessing/README.md` |
 | `manuscript/` | arXiv version of the paper (source, figures, PDF) |
 | `manuscript/supplementary/` | Supporting Information (source, figures, PDF) |
 | `docs/` | data description, list of hard-coded input paths, Zenodo manifest |
@@ -39,8 +39,8 @@ export AIMIP_TRENDS_DATA=/path/to/zenodo/data
 
 The archive keeps the layout of the original working directories, `ClimTrendBench/main/data/...` and
 `aimip/version_01/...`, under that directory. Figures are written to `ClimTrendBench/main/figures/` (Figure 1 to
-`aimip/version_01/figures/`). Some scripts still read raw AIMIP, CMIP6 and reanalysis files from absolute Midway3 paths;
-these are listed in `docs/DATA_PATHS.md`.
+`aimip/version_01/figures/`). Scripts that also read raw AIMIP, CMIP6 or reanalysis files take those locations from `src/common/paths.py` too;
+see `docs/DATA_PATHS.md`.
 
 ## Figures and the scripts that make them
 
@@ -75,7 +75,7 @@ ranges) and `fig4_corr_20261013.py` (jet-gradient correlations).
 The processed fields of this study's own ensembles (ACE2-ERA5 full forcing and fixed CO2, NeuralGCM 37-member) are
 archived on Zenodo. AIMIP output can be downloaded with `src/data_download/aimip_sync.py` from the DKRZ archive. CMIP6
 and reanalysis data come from their providers. See `docs/DATA.md`. The preprocessing scripts that build the
-intermediate files are not yet included.
+intermediate files are in `src/preprocessing/`.
 
 ## Manuscript
 
@@ -93,11 +93,6 @@ The code is released under the MIT licence (`LICENSE`).
 
 `environment.yml` lists the packages and the versions used (Python 3.12). `src/common/model_colors.py` is the model
 palette used by `aimip_palette.py`.
-
-## To do before release
-
-- [ ] Add the preprocessing scripts that build the intermediate trend and time-series files.
-- [ ] Move the remaining absolute input paths in `docs/DATA_PATHS.md` into `src/common/paths.py`.
 
 ## Citation
 

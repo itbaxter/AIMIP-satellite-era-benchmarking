@@ -50,3 +50,8 @@ CMIP6_DIR = _env("CMIP6_DIR", "/project/tas1/itbaxter/for-tiffany")
 REANALYSIS_DIR = _env("REANALYSIS_DIR", "/project/tas1/itbaxter/aimip/reanalysis_q850")
 ERA5_DAILY_DIR = _env("ERA5_DAILY_DIR", "/project/tas1/itbaxter/aimip/benchmarking_ai_variability/"
                       "Circulation-Benchmarking-AI-Emulators-data")
+# Any other Midway3 project directory that a preprocessing script reads (raw reanalysis archives and older derived
+# fields). Paths below these roots keep their Midway3 layout.
+PROJECT_DIR = _env("PROJECT_DIR", "/project/tas1")
+PROJECT2_DIR = _env("PROJECT2_DIR", "/project2/tas1")
+SCRATCH_DIR = _env("SCRATCH_DIR", "/scratch/midway3/itbaxter")

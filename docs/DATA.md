@@ -8,11 +8,17 @@ scripts read, not the raw model output: the raw pressure-level output is about 7
 1.2 TB (fixed CO2), too large for a Zenodo record. `zenodo_manifest.csv` lists every file (path relative to the
 scripts directory on Midway3, size in bytes, ensemble):
 
-| Ensemble | Files | Size |
-|---|---|---|
-| ACE2-ERA5 full forcing | 113 | 8.6 GB |
-| ACE2-ERA5 fixed CO2 | 77 | 8.9 GB |
-| NeuralGCM 37-member | 110 | 0.7 GB |
+| Zenodo file | Contents | Files | Size unzipped |
+|---|---|---|---|
+| `ace2_era5_full_forcing.zip` | ACE2-ERA5 full forcing | 113 | 8.6 GB |
+| `ace2_era5_fixed_co2.zip` | ACE2-ERA5 fixed CO2 | 77 | 8.9 GB |
+| `neuralgcm_37member.zip` | NeuralGCM 37-member | 110 | 0.7 GB |
+| `qbo_u50_series.zip` | 50 hPa equatorial wind series for Figure 5 (ERA5, AIMIP emulators, ACE2-ERA5 fixed CO2) | 2 | 0.2 MB |
+| `emfc_cospectra.zip` | 250 hPa eddy momentum flux co-spectra for Figure S4 (ERA5, CESM2-WACCM AMIP, ACE2-ERA5, NeuralGCM, ArchesWeather-V2, ArchesWeatherGen-V2; one member each) | 6 | 16 MB |
+| `md5sums.txt` | MD5 checksums of the five zips | | |
+
+All zips unpack into the data directory (`AIMIP_TRENDS_DATA`). The record is at
+https://doi.org/10.5281/zenodo.24414264.
 
 Two directories hold most of the volume: `ClimTrendBench/main/data/plev_trends` (pressure-level trend fields) and
 `ClimTrendBench/main/data/monthly_streamfunction` (monthly 250 hPa stream function). The models themselves are
@@ -30,5 +36,4 @@ available from their developers (see the paper's Open Research section).
 
 ## To do
 
-- [ ] Package the files in `zenodo_manifest.csv` (one archive per ensemble), add md5 checksums, upload, record the DOI.
 - [ ] Add the AMIP and AMIP-piForcing download and preprocessing steps.
