@@ -7,6 +7,9 @@ authors:
   - family-names: Baxter
     given-names: Ian
     affiliation: "Department of the Geophysical Sciences, The University of Chicago"
-# Add a version and the Zenodo DOI before the first release.
 version: "0.1.0"
 date-released: "2026-11-05"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24414264
+    description: Processed ensemble output archived on Zenodo

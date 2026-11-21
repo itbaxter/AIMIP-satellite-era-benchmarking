@@ -30,7 +30,7 @@ Made by `src/main_figures/fig1_land_temperature_trends.py`.
 ## Data directory
 
 All scripts read their inputs from, and write their figures to, one data directory set in `src/common/paths.py`.
-Unpack the Zenodo archive into `data/` at the top of this repository, or point the environment variable
+Unpack the Zenodo archive ([10.5281/zenodo.24414264](https://doi.org/10.5281/zenodo.24414264)) into `data/` at the top of this repository, or point the environment variable
 `AIMIP_TRENDS_DATA` at the directory that holds it:
 
 ```
@@ -101,7 +101,6 @@ palette used by `aimip_palette.py`.
       `fig1_land_temperature_trends.py`).
 - [ ] Add the preprocessing scripts that build the intermediate trend and time-series files.
 - [ ] Move the remaining absolute input paths in `docs/DATA_PATHS.md` into `src/common/paths.py`.
-- [ ] Archive a release on Zenodo and add the DOI to `CITATION.cff`, this README and the paper's Open Research section.
 
 ## Citation
 

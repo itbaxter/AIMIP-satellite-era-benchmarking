@@ -184,7 +184,7 @@ Baxter%
 , Rucker%
 \BCBL {}\ \protect \BOthers {.}}{%
 {\protect \APACyear {2026}}%
-}]{%
+{\protect \APACexlab {{\protect \BCnt {1}}}}}]{%
 baxterAIMIPSatelliteeraBenchmarking2026}
 \APACinsertmetastar {%
 baxterAIMIPSatelliteeraBenchmarking2026}%
@@ -197,7 +197,7 @@ Baxter, I.%
 \end{APACrefauthors}%
 \unskip\
 \newblock
-\APACrefYearMonthDay{2026}{}{}.
+\APACrefYearMonthDay{2026{\protect \BCnt {1}}}{}{}.
 \newblock
 \APACrefbtitle {Analysis Code for ``{{Benchmarking AIMIP}} Models over the
   Satellite Era: {{Reproducing}} the Training Record Does Not Imply Physical
@@ -209,6 +209,47 @@ Baxter, I.%
   {\url{https://github.com/itbaxter/AIMIP-satellite-era-benchmarking}}.
 \newblock
 \APACrefnote{Software}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Baxter%
+, Rucker%
+, Wu%
+, Hassanzadeh%
+\BCBL {}\ \BBA {} Shaw%
+}{%
+Baxter%
+, Rucker%
+\BCBL {}\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+{\protect \APACexlab {{\protect \BCnt {2}}}}}]{%
+baxterAIMIPSatelliteeraBenchmarkingData2026}
+\APACinsertmetastar {%
+baxterAIMIPSatelliteeraBenchmarkingData2026}%
+\begin{APACrefauthors}%
+Baxter, I.%
+, Rucker, K.%
+, Wu, B.%
+, Hassanzadeh, P.%
+\BCBL {}\ \BBA {} Shaw, T\BPBI A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026{\protect \BCnt {2}}}{}{}.
+\newblock
+\APACrefbtitle {Data for ``{{Benchmarking AIMIP}} Models over the Satellite
+  Era: {{Reproducing}} the Training Record Does Not Imply Physical
+  Consistency''.} {Data for ``{{Benchmarking AIMIP}} models over the satellite
+  era: {{Reproducing}} the training record does not imply physical
+  consistency''.}
+\newblock
+\APAChowpublished {\url{https://doi.org/10.5281/zenodo.24414264}}.
+\newblock
+\APACaddressPublisher{}{Zenodo}.
+\newblock
+\APACrefnote{Dataset}
+\newblock
+\begin{APACrefDOI} \doi{10.5281/zenodo.24414264} \end{APACrefDOI}
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%
