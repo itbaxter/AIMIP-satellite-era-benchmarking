@@ -39,6 +39,16 @@ archived on Zenodo. AIMIP output is not redistributed: `src/tools/aimip_sync.py`
 CMIP6 and reanalysis data come from their providers. See `docs/DATA.md`; the paths the scripts read are listed in
 `docs/DATA_PATHS.md`. The preprocessing scripts that build the intermediate files are not yet included.
 
+## Manuscript
+
+`manuscript/` holds the arXiv version of the paper: `main.tex`, `main.bbl`, `main.bib`, `arxiv.sty`, the seven
+main-text figures in `manuscript/figures/` and the compiled `main.pdf`. `make_arxiv.py` builds `main.tex` from the
+journal (AGU) source. To rebuild the PDF, run `pdflatex main`, `bibtex main` and `pdflatex main` twice in `manuscript/`.
+
+## Licence
+
+The code is released under the MIT licence (`LICENSE`).
+
 ## Environment
 
 `environment.yml` lists the packages and the versions used (Python 3.12). `src/vendor/model_colors.py` is the
@@ -46,7 +56,6 @@ colour-blind-safe model palette used by `aimip_palette.py`.
 
 ## To do before release
 
-- [ ] Choose a licence and add `LICENSE`.
 - [ ] Add the preprocessing scripts that build the intermediate trend and time-series files.
 - [ ] Replace the hard-coded paths with one configuration file.
 - [ ] Archive a release on Zenodo and add the DOI to `CITATION.cff`, this README and the paper's Open Research section.

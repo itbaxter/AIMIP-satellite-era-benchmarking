@@ -8,6 +8,12 @@ __pycache__/
 *.zarr/
 *.png
 *.pdf
-data/
-figures/
+/data/
+/figures/
 logs/
+.code-graph/
+
+# manuscript PDFs are tracked
+!manuscript/**/*.pdf
+!manuscript/*.pdf
+docs/HANDOFF_*.md
