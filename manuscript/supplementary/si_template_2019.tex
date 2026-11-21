@@ -1,0 +1,289 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% AGUtmpl.tex: this template file is for articles formatted with LaTeX2e,
+% Modified December 2018
+%
+% This template includes commands and instructions
+% given in the order necessary to produce a final output that will
+% satisfy AGU requirements.
+%
+% FOR FIGURES, DO NOT USE \psfrag
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% IMPORTANT NOTE:
+%
+% SUPPORTING INFORMATION DOCUMENTATION IS NOT COPYEDITED BEFORE PUBLICATION.
+%
+%
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Step 1: Set the \documentclass
+%
+%
+% PLEASE USE THE DRAFT OPTION TO SUBMIT YOUR PAPERS.
+% The draft option produces double spaced output.
+%
+% Choose the journal abbreviation for the journal you are
+% submitting to:
+
+% jgrga JOURNAL OF GEOPHYSICAL RESEARCH (use for all of them)
+% gbc   GLOBAL BIOCHEMICAL CYCLES
+% grl   GEOPHYSICAL RESEARCH LETTERS
+% pal   PALEOCEANOGRAPHY 
+% ras   RADIO SCIENCE
+% rog   REVIEWS OF GEOPHYSICS
+% tec   TECTONICS
+% wrr   WATER RESOURCES RESEARCH
+% gc    GEOCHEMISTRY, GEOPHYSICS, GEOSYSTEMS
+% sw    SPACE WEATHER
+% ms    JAMES
+% ef    EARTH'S FUTURE
+%
+%
+%
+% (If you are submitting to a journal other than jgrga,
+% substitute the initials of the journal for "jgrga" below.)
+
+% ms selects JAMES (Journal of Advances in Modeling Earth Systems).
+\documentclass[draft,ms]{agutexSI2019}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%  SUPPORTING INFORMATION TEMPLATE
+%
+%% ------------------------------------------------------------------------ %%
+%
+%
+ \usepackage{graphicx}
+ % \usepackage{caption}
+ \usepackage{booktabs}
+ \usepackage{longtable}
+ \usepackage[LGRgreek]{mathastext}
+ \usepackage[final]{changes}
+ \usepackage[inline]{trackchanges} %for better track changes. finalnew option will compile document with changes 
+ % \usepackage{geometry}
+ % \usepackage{setspace}
+
+%  Uncomment the following command to allow illustrations to print
+%   when using Draft:
+ \setkeys{Gin}{draft=false}
+%
+%% ------------------------------------------------------------------------ %%
+%
+%  ENTER PREAMBLE
+%
+%% ------------------------------------------------------------------------ %%
+
+\begin{document}
+
+%% ------------------------------------------------------------------------ %%
+%
+%  TITLE
+%
+%% ------------------------------------------------------------------------ %%
+
+\title{Supporting Information for ``Benchmarking AIMIP models over the satellite era: Reproducing the training record does not imply physical consistency''}
+
+%% ------------------------------------------------------------------------ %%
+%
+%  AUTHORS AND AFFILIATIONS
+%
+%% ------------------------------------------------------------------------ %%
+
+\authors{I. Baxter\affil{1}, K. Rucker\affil{1}, B. Wu\affil{2}, P. Hassanzadeh\affil{1}, T. A. Shaw\affil{1}
+}
+
+
+\affiliation{1}{Department of the Geophysical Sciences, The University of Chicago, Chicago, IL, USA}
+\affiliation{2}{School of Atmospheric Sciences, Nanjing University, Jiangsu, China}
+
+
+%% ------------------------------------------------------------------------ %%
+%
+%  BEGIN ARTICLE
+%
+%% ------------------------------------------------------------------------ %%
+
+\begin{article}
+
+%% ------------------------------------------------------------------------ %%
+%
+%  TEXT
+%
+%% ------------------------------------------------------------------------ %%
+
+
+
+\noindent\textbf{Contents of this file}
+%%%Remove or add items as needed%%%
+\begin{enumerate}
+\item Metrics
+\item Figures S1 to S9
+\item Tables S1 to S2
+%if Tables are larger than 1 page, upload as separate excel file
+\end{enumerate}
+
+\section{Metrics}
+\subsection{Eddy momentum flux convergence co-spectra}
+Extratropical atmospheric dynamics are dominated by the interactions of eddies (deviations from the zonal mean) and the jet stream (mean flow). This interaction can be quantified by eddy flux co-spectra, which are here computed following previous work~\cite{hayashiGeneralizedMethodResolving1971, randelPhaseSpeedSpectra1991, chenPhaseSpeedSpectra2007a, lutskoLowerTroposphericEddyMomentum2017, baxterBenchmarkingAtmosphericCirculation2026}. DJFM 250 hPa eddy momentum fluxes are calculated from anomalous daily mean horizontal winds (u, v) from ERA5, AMIP, ACE2-ERA5, and NeuralGCM following the approach of~\citeA{randelPhaseSpeedSpectra1991}. Daily mean anomalies are computed by removing the annual cycle and tapered by a Hanning window. For each year, u and v are transformed from time and space dimensions to frequency and wavenumber space, then summed over all wavenumbers. The spectra are linearly interpolated to angular phase speed bins and smoothed using a Gaussian filter. Eddy momentum flux convergence is then calculated as the meridional gradient of eddy momentum flux following~\citeA{chenPhaseSpeedSpectra2007a} (Figure~\ref{fig:emfc_trends}).
+
+
+\subsection{Eastward wave-activity flux}
+To measure the strength of the summertime wave train over the North Atlantic and Eurasia independently of its position, we compute the zonal (eastward) component of the stationary wave-activity flux of~\citeA{plumbThreeDimensionalPropagationStationary1985} from the 1981--2014 JJA 250 hPa meridional wind trend of each ensemble member. The eddy meridional wind $v^*$ is the trend minus its zonal mean, so the diagnostic describes the zonally asymmetric trend pattern rather than the full flow. The zonal component of the Plumb flux contains a term proportional to $(p/p_0)\cos\phi\,v^{*2}$, where $\phi$ is latitude, $p = 250$ hPa and $p_0 = 1000$ hPa, and a second term involving the zonal derivative of the product of $v^*$ and the eddy geopotential $\Phi^*$. We retain only the first term. Computing the second term with a geostrophically balanced $\Phi^*$ changes the sector-mean flux by $-2\%$ in ERA5 and by $-2\%$ to $+7\%$ in the ensemble medians. The flux is averaged over 40--65$^\circ$N, 60$^\circ$W--120$^\circ$E (dashed lines in Figure~6a of the main text) and computed separately for each member before averaging over each ensemble.
+
+The flux complements the wave-train index (Figure~6b of the main text). The index projects each member's trend onto the four ERA5 centers of action and therefore depends on both the amplitude and the longitudinal position of the wave train, whereas the flux depends only on the amplitude because $v^{*2}$ is independent of the sign and phase of $v^*$. A low index with a near-ERA5 flux would indicate a displaced wave train, and a low index with a low flux a wave train that is too weak. Because $v^{*2}$ is positive, internal variability adds to the flux of each member instead of canceling between members, so the ensemble-mean flux is not reduced by averaging in the way that the ensemble-mean wave-train index is.
+\bibliography{main}
+
+%% ------------------------------------------------------------------------ %%
+%
+%  END ARTICLE
+%
+%% ------------------------------------------------------------------------ %%
+\end{article}
+\renewcommand{\thefigure}{S\arabic{figure}} % Label figures as S1, S2, etc.
+
+\clearpage
+\setcounter{figure}{0}
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth,height=0.72\textheight,keepaspectratio]{figures/supplementary/figS3_tas_annual_spatial_trends.pdf}
+    \caption{Linear trends from 1981 to 2014 of annual-mean 2 m air temperature for (a) ERA5 and (b-m) the ensemble mean of each model. Stippling indicates statistically significant trends at the 95\% confidence level. Panel titles give the mean absolute error (MAE) of the land trends relative to ERA5 and the ratio of land to ocean trends (L/O). See~\citeA{hennAIMIPPhase12026} for an analysis of global near-surface temperature trends.}
+    \label{fig:tas_trend_maps}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth,height=0.72\textheight,keepaspectratio]{figures/supplementary/fig_huss_spatial_1981-2014_aimip_reordered.pdf}
+    \caption{Linear trends from 1981 to 2014 of annual-mean 2 m specific humidity for (a) ERA5 and (b-i) the ensemble mean of each model. Stippling indicates statistically significant trends at the 95\% confidence level. Panel titles give the pattern correlation with ERA5 (* statistically significant).}
+    \label{fig:si_huss_maps}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth,height=0.72\textheight,keepaspectratio]{figures/supplementary/fig01_hus_ann_1981-2014_aimip_reordered.pdf}
+    \caption{Linear trends from 1981 to 2014 of zonal-mean annual-mean specific humidity (shading) for (a) ERA5 and (b-l) the ensemble mean of each model. Contours show the climatology (g kg$^{-1}$). Stippling indicates statistically significant trends according to a two-sided t-test.}
+    \label{fig:si_zm_hus}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth,height=0.72\textheight,keepaspectratio]{figures/supplementary/fig_emfc_ch07_DJFM_SH_1981-2014.pdf}
+    \caption{DJFM 250 hPa transient eddy momentum flux convergence against latitude and angular phase speed, following~\citeA{chenPhaseSpeedSpectra2007a}, for (a) ERA5, (b) one AMIP model (CESM2-WACCM), (c) ACE2-ERA5, (d) NeuralGCM, (e) ArchesWeather-V2 and (f) ArchesWeatherGen-V2, one member each. Shading shows the linear trend from 1981 to 2014 and black contours the 1981-2014 climatology (negative dashed). The purple line is the DJFM zonal-mean 250 hPa zonal wind divided by the cosine of latitude, the critical line.}
+    \label{fig:emfc_trends}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth,height=0.72\textheight,keepaspectratio]{figures/supplementary/fig01_poleward_jet_shift_ta_djf_1981-2020_ace2_fixed_reordered.pdf}
+    \caption{Linear trends of zonal-mean DJF temperature (shading) for (a) ERA5, (b) AMIP, (c) AMIP-piForcing, (d) NeuralGCM (37 members), (e) NeuralGCM (AIMIP), (f) MD-1p5, (g) ArchesWeather-V2, (h) ArchesWeatherGen-V2, (i) cBottle-1-3, (j) ACE2-1-ERA5 (AIMIP), (k) ACE2-ERA5 (full forcing) and (l) ACE2-ERA5 (fixed CO$_2$). Contours show the DJF climatology (K). Stippling indicates statistically significant trends according to a two-sided t-test. Trends are computed over 1981-2020 for most datasets and over 1981-2014 for AMIP and AMIP-piForcing, and are scaled to the change over the fitting period.}
+    \label{fig:si_zm_ta}
+\end{figure}
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth,height=0.72\textheight,keepaspectratio]{figures/supplementary/figS5_va_jja_250hPa_300E_120E_20_80N_spatial_trends_reordered.pdf}
+    \caption{Linear trends from 1981 to 2014 of JJA 250 hPa meridional wind for (a) ERA5 and (b-l) the ensemble means of each model, with panels as in Figure~\ref{fig:si_zm_ta}. Stippling in (a) indicates statistically significant ERA5 trends according to a two-sided t-test. Stippling in (b-l) indicates where the ERA5 trend lies outside the 5th-95th percentiles of the ensemble members. The pattern correlation between ERA5 and each ensemble-mean trend is given in each panel title (* statistically significant). The final panel shows the trend of the leading mode of the European meridional wind for each member.}
+    \label{fig:si_va_maps}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth,height=0.72\textheight,keepaspectratio]{figures/supplementary/figS5_va_jja_250hPa_300E_120E_20_80N_spatial_trends_best_reordered.pdf}
+    \caption{As in Figure~\ref{fig:si_va_maps} but showing, for each ensemble in (b-l), the member with the highest pattern correlation with ERA5.}
+    \label{fig:europe_vwinds_trends_best}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth,height=0.58\textheight,keepaspectratio]{figures/supplementary/fig6_hsf250_annual_1981_2014_spatial_trends_reordered_fdr.pdf}
+    \caption{Linear trends from 1981 to 2014 of annual-mean 250 hPa stream function for (a) ERA5 and (b-l) the ensemble means of each model, with panels as in Figure~\ref{fig:si_zm_ta}. Stippling in (a) indicates statistically significant ERA5 trends according to a two-sided t-test after controlling the false discovery rate \cite{wilksStipplingShowsStatistically2016}. Stippling in (b-l) indicates where the ERA5 trend lies outside the ensemble spread after controlling the false discovery rate. The area-weighted pattern correlation between ERA5 and each ensemble-mean trend on a common 2.8$^\circ$ grid is given in each panel title (* statistically significant).}
+    \label{fig:si_psi_maps}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth,height=0.72\textheight,keepaspectratio]{figures/supplementary/fig01_poleward_jet_shift_ua_djf_1981-2020_ace2_fixed_reordered.pdf}
+    \caption{As in Figure~\ref{fig:si_zm_ta} but for the zonal-mean DJF zonal wind (contours in m s$^{-1}$).}
+    \label{fig:si_zm_ua}
+\end{figure}
+
+
+\clearpage
+\setcounter{figure}{0}
+
+\begin{table}
+	\centering
+	\caption{AMIP members used in each figure (CMIP6 forcing variant f1, 1981-2014). Columns give the number of members used in Figure 2 (air temperature, ta); in Figure 3 (ta and specific humidity, hus, complete in every year); in Figures 4, 6, \ref{fig:si_va_maps}, \ref{fig:europe_vwinds_trends_best} and \ref{fig:si_psi_maps} (zonal and meridional wind, ua and va, and ta; Figure 7 uses these members other than MPI-ESM-1-2-HAM); in Figures 1 and \ref{fig:tas_trend_maps} (2 m temperature, tas); in Figure \ref{fig:si_huss_maps} (2 m specific humidity, huss); and in Figure \ref{fig:si_zm_hus} (zonal-mean hus). Members are listed by realization (r), initialization (i), physics (p) and forcing (f) index.}
+	\fontsize{9}{10.5}\selectfont % small type with single-spaced rows (the draft class sets \small on 22 pt)
+	\begin{tabular}{l c c c c c c l}
+	\hline
+	Model & ta & ta, hus & ua, va, ta & tas & huss & hus & Members \\
+	\hline
+	ACCESS-CM2 & 4 & 4 & 4 & 0 & 4 & 4 & r1-4 i1p1f1 \\
+	ACCESS-ESM1-5 & 10 & 10 & 10 & 3 & 10 & 10 & r1-10 i1p1f1 \\
+	BCC-CSM2-MR & 3 & 3 & 3 & 2 & 0 & 3 & r1-3 i1p1f1 \\
+	BCC-ESM1 & 3 & 3 & 3 & 3 & 0 & 3 & r1-3 i1p1f1 \\
+	CAMS-CSM1-0 & 3 & 3 & 3 & 3 & 0 & 3 & r1-3 i1p1f1 \\
+	CAS-ESM2-0 & 4 & 4 & 0 & 0 & 1 & 4 & r1-4 i1p1f1 \\
+	CESM2 & 10 & 10 & 10 & 10 & 10 & 10 & r1-10 i1p1f1 \\
+	CESM2-FV2 & 4 & 4 & 4 & 3 & 4 & 4 & r1-3 i1p1f1; r1 i2p2f1 \\
+	CESM2-WACCM & 3 & 3 & 3 & 3 & 3 & 3 & r1-3 i1p1f1 \\
+	CESM2-WACCM-FV2 & 2 & 2 & 2 & 2 & 2 & 2 & r1, r3 i1p1f1 \\
+	CIESM & 0 & 0 & 0 & 3 & 0 & 0 & r1-3 i1p1f1 \\
+	CMCC-CM2-SR5 & 1 & 1 & 1 & 1 & 1 & 1 & r1 i1p1f1 \\
+	CanESM5 & 7 & 7 & 7 & 7 & 7 & 7 & r1-2 i1p1f1; r1-5 i1p2f1 \\
+	E3SM-1-0 & 0 & 0 & 0 & 3 & 0 & 0 & r1-3 i1p1f1 \\
+	EC-Earth3 & 0 & 0 & 0 & 3 & 0 & 0 & r1, r3, r4 i1p1f1 \\
+	EC-Earth3-AerChem & 0 & 0 & 0 & 1 & 0 & 0 & r1 i1p1f1 \\
+	EC-Earth3-Veg & 0 & 0 & 0 & 2 & 0 & 0 & r1, r4 i1p1f1 \\
+	FGOALS-f3-L & 0 & 0 & 0 & 3 & 0 & 3 & r1-3 i1p1f1 \\
+	FGOALS-g3 & 5 & 1 & 0 & 0 & 1 & 1 & r1-5 i1p1f1 \\
+	FIO-ESM-2-0 & 6 & 6 & 6 & 6 & 0 & 6 & r1-3 i1p1f1; r1-3 i1p2f1 \\
+	GFDL-AM4 & 0 & 0 & 0 & 1 & 0 & 0 & r1 i1p1f1 \\
+	GFDL-CM4 & 0 & 0 & 0 & 1 & 0 & 0 & r1 i1p1f1 \\
+	GFDL-ESM4 & 0 & 0 & 0 & 1 & 0 & 0 & r1 i1p1f1 \\
+	GISS-E2-1-G & 0 & 0 & 0 & 0 & 15 & 0 & r1-5 i1p1f1; r1-5 i1p3f1; r1-5 i1p5f1 \\
+	GISS-E2-2-G & 5 & 5 & 5 & 5 & 5 & 5 & r1-5 i1p3f1 \\
+	IITM-ESM & 1 & 1 & 1 & 1 & 1 & 1 & r1 i1p1f1 \\
+	INM-CM4-8 & 0 & 0 & 0 & 1 & 0 & 0 & r1 i1p1f1 \\
+	INM-CM5-0 & 0 & 0 & 0 & 1 & 0 & 0 & r1 i1p1f1 \\
+	KACE-1-0-G & 0 & 0 & 0 & 1 & 0 & 0 & r1 i1p1f1 \\
+	KIOST-ESM & 0 & 0 & 0 & 1 & 0 & 0 & r1 i1p1f1 \\
+	MIROC6 & 10 & 10 & 10 & 10 & 10 & 10 & r1-10 i1p1f1 \\
+	MPI-ESM-1-2-HAM & 3 & 3 & 3 & 1 & 3 & 3 & r1-3 i1p1f1 \\
+	MPI-ESM1-2-HR & 3 & 3 & 3 & 3 & 3 & 3 & r1-3 i1p1f1 \\
+	MPI-ESM1-2-LR & 3 & 3 & 3 & 3 & 3 & 3 & r1-3 i1p1f1 \\
+	MRI-ESM2-0 & 3 & 3 & 3 & 3 & 3 & 3 & r1-3 i1p1f1 \\
+	NESM3 & 5 & 5 & 5 & 5 & 0 & 5 & r1-5 i1p1f1 \\
+	NorCPM1 & 10 & 10 & 10 & 10 & 10 & 10 & r1-10 i1p1f1 \\
+	NorESM2-LM & 3 & 2 & 2 & 1 & 2 & 2 & r1 i1p1f1; r1 i1p2f1; r1 i1p4f1 \\
+	SAM0-UNICON & 1 & 1 & 1 & 1 & 1 & 1 & r1 i1p1f1 \\
+	TaiESM1 & 1 & 1 & 0 & 1 & 0 & 1 & r1 i1p1f1 \\
+	\hline
+	Total & 113 & 108 & 102 & 109 & 99 & 111 & \\
+	\hline
+	\end{tabular}
+	\label{tab:cmip6_amip_inventory}
+\end{table}
+
+\begin{table}
+	\centering
+	\caption{AMIP-piForcing members used in each figure (variant f1, 1981-2014), with columns as in Table~\ref{tab:cmip6_amip_inventory}.}
+	\fontsize{9}{10.5}\selectfont % small type with single-spaced rows (the draft class sets \small on 22 pt)
+	\begin{tabular}{l c c c c c c l}
+	\hline
+	Model & ta & ta, hus & ua, va, ta & tas & huss & hus & Members \\
+	\hline
+	CESM2 & 1 & 1 & 1 & 1 & 1 & 1 & r1 i1p1f1 \\
+	CanESM5 & 3 & 3 & 3 & 3 & 3 & 3 & r1-3 i1p2f1 \\
+	MIROC6 & 1 & 1 & 1 & 1 & 1 & 1 & r1 i1p1f1 \\
+	MRI-ESM2-0 & 1 & 1 & 1 & 1 & 1 & 1 & r1 i1p1f1 \\
+	TaiESM1 & 1 & 0 & 1 & 1 & 1 & 0 & r1 i1p1f1 \\
+	\hline
+	Total & 7 & 6 & 7 & 7 & 7 & 6 & \\
+	\hline
+	\end{tabular}
+	\label{tab:hist_ghg_nat_aer_inventory}
+\end{table}
+
+\end{document}

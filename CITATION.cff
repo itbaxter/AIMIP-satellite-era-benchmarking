@@ -1,11 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper and this software."
-title: "Analysis code for: Benchmarking satellite-era temperature and circulation trends in AI Model Intercomparison Project models"
+title: "Analysis code for: Benchmarking AIMIP models over the satellite era: Reproducing the training record does not imply physical consistency"
 type: software
+repository-code: "https://github.com/itbaxter/AIMIP-satellite-era-benchmarking"
 authors:
   - family-names: Baxter
     given-names: Ian
     affiliation: "Department of the Geophysical Sciences, The University of Chicago"
-# Add co-authors of the code, a version, the repository URL and the Zenodo DOI before the first release.
+# Add a version and the Zenodo DOI before the first release.
 version: "0.1.0"
 date-released: "2026-11-05"

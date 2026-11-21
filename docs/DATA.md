@@ -20,7 +20,7 @@ available from their developers (see the paper's Open Research section).
 
 ## Downloaded by the user (not redistributed)
 
-- **AIMIP submissions**: `src/tools/aimip_sync.py` mirrors the AIMIP archive from the DKRZ S3 bucket `ai-mip`
+- **AIMIP submissions**: `data_download/aimip_sync.py` mirrors the AIMIP archive from the DKRZ S3 bucket `ai-mip`
   (endpoint `https://s3.eu-dkrz-1.dkrz.cloud`, anonymous access) into the local layout the scripts expect, for example
   `python aimip_sync.py --root /path/to/AIMIP/data --check` (read-only), then `--download --apply`. The endpoint
   refused requests from the authors' laptop and from Midway3 login nodes (HTTP 403), so run downloads from a compute

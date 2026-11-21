@@ -145,7 +145,8 @@ Baxter%
 \BCBL {}\ \BBA {} Shaw%
 }{%
 Baxter%
-\ \protect \BOthers {.}}{%
+, Pahlavan%
+\BCBL {}\ \protect \BOthers {.}}{%
 {\protect \APACyear {2026}}%
 }]{%
 baxterBenchmarkingAtmosphericCirculation2026}
@@ -170,6 +171,44 @@ Baxter, I.%
 \APACjournalVolNumPages{Geophysical Research Letters}{53}{4}{e2025GL119877}.
 \newblock
 \begin{APACrefDOI} \doi{10.1029/2025GL119877} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Baxter%
+, Rucker%
+, Wu%
+, Hassanzadeh%
+\BCBL {}\ \BBA {} Shaw%
+}{%
+Baxter%
+, Rucker%
+\BCBL {}\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+baxterAIMIPSatelliteeraBenchmarking2026}
+\APACinsertmetastar {%
+baxterAIMIPSatelliteeraBenchmarking2026}%
+\begin{APACrefauthors}%
+Baxter, I.%
+, Rucker, K.%
+, Wu, B.%
+, Hassanzadeh, P.%
+\BCBL {}\ \BBA {} Shaw, T\BPBI A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {Analysis Code for ``{{Benchmarking AIMIP}} Models over the
+  Satellite Era: {{Reproducing}} the Training Record Does Not Imply Physical
+  Consistency''.} {Analysis code for ``{{Benchmarking AIMIP}} models over the
+  satellite era: {{Reproducing}} the training record does not imply physical
+  consistency''.}
+\newblock
+\APAChowpublished
+  {\url{https://github.com/itbaxter/AIMIP-satellite-era-benchmarking}}.
+\newblock
+\APACrefnote{Software}
 \PrintBackRefs{\CurrentBib}
 
 \bibitem [\protect \citeauthoryear {%

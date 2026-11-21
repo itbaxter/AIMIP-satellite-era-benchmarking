@@ -1,0 +1,260 @@
+\begin{thebibliography}{}
+
+\bibitem [\protect \citeauthoryear {%
+Baxter%
+, Pahlavan%
+, Hassanzadeh%
+, Rucker%
+\BCBL {}\ \BBA {} Shaw%
+}{%
+Baxter%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+baxterBenchmarkingAtmosphericCirculation2026}
+\APACinsertmetastar {%
+baxterBenchmarkingAtmosphericCirculation2026}%
+\begin{APACrefauthors}%
+Baxter, I.%
+, Pahlavan, H\BPBI A.%
+, Hassanzadeh, P.%
+, Rucker, K.%
+\BCBL {}\ \BBA {} Shaw, T\BPBI A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Benchmarking {{Atmospheric Circulation Variability}} in
+  an {{AI Emulator}}, {{ACE2}}, and a {{Hybrid Model}}, {{NeuralGCM}}}
+  {Benchmarking {{Atmospheric Circulation Variability}} in an {{AI Emulator}},
+  {{ACE2}}, and a {{Hybrid Model}}, {{NeuralGCM}}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Geophysical Research Letters}{53}{4}{e2025GL119877}.
+\newblock
+\begin{APACrefDOI} \doi{10.1029/2025GL119877} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Chen%
+\ \BBA {} Held%
+}{%
+Chen%
+\ \BBA {} Held%
+}{%
+{\protect \APACyear {2007}}%
+}]{%
+chenPhaseSpeedSpectra2007a}
+\APACinsertmetastar {%
+chenPhaseSpeedSpectra2007a}%
+\begin{APACrefauthors}%
+Chen, G.%
+\BCBT {}\ \BBA {} Held, I\BPBI M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2007}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Phase Speed Spectra and the Recent Poleward Shift of
+  {{Southern Hemisphere}} Surface Westerlies} {Phase speed spectra and the
+  recent poleward shift of {{Southern Hemisphere}} surface westerlies}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Geophysical Research Letters}{34}{21}{}.
+\newblock
+\begin{APACrefDOI} \doi{10.1029/2007GL031200} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Hayashi%
+}{%
+Hayashi%
+}{%
+{\protect \APACyear {1971}}%
+}]{%
+hayashiGeneralizedMethodResolving1971}
+\APACinsertmetastar {%
+hayashiGeneralizedMethodResolving1971}%
+\begin{APACrefauthors}%
+Hayashi, Y.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1971}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A Generalized Method of Resolving Disturbances into
+  Progressive and Retrogressive Waves by Space {{Fourier}} and Time
+  Cross-Spectral Analyses} {A generalized method of resolving disturbances into
+  progressive and retrogressive waves by space {{Fourier}} and time
+  cross-spectral analyses}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of the Meteorological Society of Japan. Ser.
+  II}{49}{2}{125--128}.
+\newblock
+\begin{APACrefDOI} \doi{10.2151/jmsj1965.49.2_125} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Henn%
+\ \protect \BOthers {.}}{%
+Henn%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+hennAIMIPPhase12026}
+\APACinsertmetastar {%
+hennAIMIPPhase12026}%
+\begin{APACrefauthors}%
+Henn, B.%
+, Bretherton, C\BPBI S.%
+, Kodunov, N.%
+, Lessig, C.%
+, Molina, M\BPBI J.%
+, Arcomano, T.%
+\BDBL {}Lopez-Gomez, I.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {{{AIMIP Phase}} 1: Systematic Evaluations of {{AI}} Weather and
+  Climate Models.} {{{AIMIP Phase}} 1: Systematic evaluations of {{AI}} weather
+  and climate models.}
+\newblock
+\APAChowpublished {arXiv preprint arXiv:2605.06944}.
+\newblock
+\begin{APACrefURL} \url{http://arxiv.org/abs/2605.06944} \end{APACrefURL}
+\newblock
+\begin{APACrefDOI} \doi{10.48550/arXiv.2605.06944} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Lutsko%
+, Held%
+, Zurita-Gotor%
+\BCBL {}\ \BBA {} O’Rourke%
+}{%
+Lutsko%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2017}}%
+}]{%
+lutskoLowerTroposphericEddyMomentum2017}
+\APACinsertmetastar {%
+lutskoLowerTroposphericEddyMomentum2017}%
+\begin{APACrefauthors}%
+Lutsko, N\BPBI J.%
+, Held, I\BPBI M.%
+, Zurita-Gotor, P.%
+\BCBL {}\ \BBA {} O’Rourke, A\BPBI K.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2017}{{\APACmonth{11}}}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Lower-{Tropospheric} {Eddy} {Momentum} {Fluxes} in
+  {Idealized} {Models} and {Reanalysis} {Data}} {Lower-{Tropospheric} {Eddy}
+  {Momentum} {Fluxes} in {Idealized} {Models} and {Reanalysis} {Data}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of the Atmospheric
+  Sciences}{74}{11}{3787--3797}.
+\newblock
+\begin{APACrefURL}
+  [{2025-08-08}]\url{https://journals.ametsoc.org/view/journals/atsc/74/11/jas-d-17-0099.1.xml}
+  \end{APACrefURL}
+\newblock
+\begin{APACrefDOI} \doi{10.1175/JAS-D-17-0099.1} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Plumb%
+}{%
+Plumb%
+}{%
+{\protect \APACyear {1985}}%
+}]{%
+plumbThreeDimensionalPropagationStationary1985}
+\APACinsertmetastar {%
+plumbThreeDimensionalPropagationStationary1985}%
+\begin{APACrefauthors}%
+Plumb, R\BPBI A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1985}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {On the Three-Dimensional Propagation of Stationary
+  Waves} {On the three-dimensional propagation of stationary waves}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of the Atmospheric Sciences}{42}{3}{217-229}.
+\newblock
+\begin{APACrefURL}
+  \url{https://journals.ametsoc.org/view/journals/atsc/42/3/1520-0469\_1985\_042\_0217\_ottdpo\_2\_0\_co\_2.xml}
+  \end{APACrefURL}
+\newblock
+\begin{APACrefDOI} \doi{10.1175/1520-0469(1985)042<0217:OTTDPO>2.0.CO;2}
+  \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Randel%
+\ \BBA {} Held%
+}{%
+Randel%
+\ \BBA {} Held%
+}{%
+{\protect \APACyear {1991}}%
+}]{%
+randelPhaseSpeedSpectra1991}
+\APACinsertmetastar {%
+randelPhaseSpeedSpectra1991}%
+\begin{APACrefauthors}%
+Randel, W\BPBI J.%
+\BCBT {}\ \BBA {} Held, I\BPBI M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1991}{{\APACmonth{03}}}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Phase {{Speed Spectra}} of {{Transient Eddy Fluxes}} and
+  {{Critical Layer Absorption}}} {Phase {{Speed Spectra}} of {{Transient Eddy
+  Fluxes}} and {{Critical Layer Absorption}}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of the Atmospheric Sciences}{48}{5}{688--697}.
+\newblock
+\begin{APACrefDOI} \doi{10.1175/1520-0469(1991)048<0688:PSSOTE>2.0.CO;2}
+  \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Wilks%
+}{%
+Wilks%
+}{%
+{\protect \APACyear {2016}}%
+}]{%
+wilksStipplingShowsStatistically2016}
+\APACinsertmetastar {%
+wilksStipplingShowsStatistically2016}%
+\begin{APACrefauthors}%
+Wilks, D\BPBI S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2016}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {``The Stippling Shows Statistically Significant Grid
+  Points'': How Research Results are Routinely Overstated and Overinterpreted,
+  and What to Do about It} {``the stippling shows statistically significant
+  grid points'': How research results are routinely overstated and
+  overinterpreted, and what to do about it}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Bulletin of the American Meteorological
+  Society}{97}{12}{2263-2273}.
+\newblock
+\begin{APACrefURL}
+  \url{https://journals.ametsoc.org/view/journals/bams/97/12/bams-d-15-00267.1.xml}
+  \end{APACrefURL}
+\newblock
+\begin{APACrefDOI} \doi{10.1175/BAMS-D-15-00267.1} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\end{thebibliography}
