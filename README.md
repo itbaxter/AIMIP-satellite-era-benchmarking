@@ -6,6 +6,13 @@ Advances in Modeling Earth Systems). The scripts compute 1981-2014 trends (per 3
 AMIP-piForcing archives of CMIP6, NeuralGCM and ACE2-ERA5 ensembles and ERA5, and draw the figures of the main text and
 the Supporting Information.
 
+![Figure 1 of the paper](docs/images/fig1_land_temperature_trends.png)
+
+*Figure 1.* Annual mean near-surface (2 m) temperature anomalies over land (north of 60°S) relative to the 1981-1999
+climatology in (a) AMIP and AMIP-piForcing models, (b) hybrid NeuralGCM models, (c) ACE2-ERA5 models and (d) the other
+fully data-driven AIMIP models, with ERA5 in black, and (e) 1981-2014 land temperature trends of each ensemble member.
+Made by `src/main_figures/fig1_land_temperature_trends.py`.
+
 ## Layout
 
 | Directory | Contents |

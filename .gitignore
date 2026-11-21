@@ -17,3 +17,4 @@ logs/
 !manuscript/**/*.pdf
 !manuscript/*.pdf
 docs/HANDOFF_*.md
+!docs/images/*.png
