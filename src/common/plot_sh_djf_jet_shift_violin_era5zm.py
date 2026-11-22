@@ -54,8 +54,8 @@ BASE_DIR = paths.CTB_DIR
 sys.path.insert(0, BASE_DIR)
 
 import plot_sh_djf_jet_shift_violin as base  # noqa: E402
-import figS6_va250_trend_maps as s5  # noqa: E402
-from figS5_figS9_ta_ua_zonal_mean_trends import build_diverging_cmap  # noqa: E402
+import figS7_va250_trend_maps as s5  # noqa: E402
+from figS4_figS5_ua_ta_zonal_mean_trends import build_diverging_cmap  # noqa: E402
 from trend_sig_ar1 import ar1_trend_test  # noqa: E402
 
 ERA5_ZM_DIR = os.path.abspath(os.path.join(BASE_DIR, "..", "..", "process_AI", "data"))
@@ -66,7 +66,7 @@ ALPHA = 0.05   # local significance for stippling
 FDR_Q = 0.10   # field significance, reported only
 
 # Manuscript names for the ACE2 runs (this figure only; the shared dict in
-# figS6_va250_trend_maps is not changed on disk).
+# figS7_va250_trend_maps is not changed on disk).
 s5._VIOLIN_DISPLAY = {**s5._VIOLIN_DISPLAY,
                       "ACE2-ERA5": "ACE2-1-\nERA5\n(AIMIP)",
                       "ACE2_37": "ACE2-\nERA5\n(full\nforcing)",

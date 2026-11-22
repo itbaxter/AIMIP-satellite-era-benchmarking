@@ -5,7 +5,7 @@ Figure 5 (20-80N, 60W-120E): per-member pattern correlation with ERA5 against th
 perfect-model range, and per-member amplitude (regression of member on ERA5 pattern).
 
 Inputs: data/plev_trends/va_<src>_jja[_aimip]_trend_clim_1981_2014.nc (the per-member trend maps
-behind figS6_va250_trend_maps.py). 250 hPa selected where a level dimension exists; cBottle-1-3
+behind figS7_va250_trend_maps.py). 250 hPa selected where a level dimension exists; cBottle-1-3
 (no 250 hPa level, HEALPix cells with lat/lon) is interpolated linearly in ln(p) between 300 and
 200 hPa and then onto the grid. All fields linearly interpolated to a common 2-deg grid (GLAT/GLON;
 used for the box indices). Since 2026-10-10 the pattern correlations, amplitudes and the
@@ -41,7 +41,7 @@ import matplotlib.pyplot as plt
 from matplotlib.gridspec import GridSpec
 
 import plot_sh_djf_jet_shift_violin_era5zm as e5   # manuscript display names, font scaling
-import figS6_va250_trend_maps as s5
+import figS7_va250_trend_maps as s5
 from plot_fig6_wavepath_profiles import EXCLUDE, F1
 
 BASE = paths.CTB_DIR

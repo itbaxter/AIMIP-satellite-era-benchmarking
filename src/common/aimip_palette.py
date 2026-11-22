@@ -3,7 +3,7 @@
 Wraps ~/brain/tooling/plotting/model_colors.py, which gives one colour per model, the same in every
 figure, and maps each plotting script's internal dataset keys onto the display names used there.
 The key maps are per script because "NeuralGCM" means the AIMIP NeuralGCM in Fig. 1, Fig. 3 and the
-figS6_va250_trend_maps violins, but the 37-member NeuralGCM ensemble in Fig. 2.
+figS7_va250_trend_maps violins, but the 37-member NeuralGCM ensemble in Fig. 2.
 """
 # Code-release layout: shared modules in src/common, figure scripts in src/main_figures and
 # src/supplementary_figures; input and output locations in src/common/paths.py.
@@ -42,7 +42,7 @@ KEYS = {
     "fig3": dict(_SHARED, amip="AMIP", amip_piforcing="AMIP-piForcing", NeuralGCM="NeuralGCM (AIMIP)",
                  NeuralGCM37="NeuralGCM", ACE2_37="ACE2-ERA5 (full forcing)",
                  ACE2_FIXED="ACE2-ERA5 (fixed CO2)", **{"ACE2-ERA5": "ACE2-1-ERA5 (AIMIP)"}),
-    # figS6_va250_trend_maps.py, _VIOLIN_COLORS (violins of Figs. 4, 5 and 6)
+    # figS7_va250_trend_maps.py, _VIOLIN_COLORS (violins of Figs. 4, 5 and 6)
     "s5": dict(_SHARED, ERA5="ERA5", AMIP="AMIP", AMIP_PIFORCING="AMIP-piForcing", NGCM="NeuralGCM",
                NeuralGCM="NeuralGCM (AIMIP)", ACE2_37="ACE2-ERA5 (full forcing)",
                ACE2_FIXED="ACE2-ERA5 (fixed CO2)", **{"ACE2-ERA5": "ACE2-1-ERA5 (AIMIP)"}),

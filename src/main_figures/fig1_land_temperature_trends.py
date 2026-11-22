@@ -141,7 +141,7 @@ colors = [
 # colors = mpl.colormaps['colorblind'].resample(20).colors #.resampled(14).colors
 # colors = sns.color_palette("hls", 20)
 
-# 2026-10-09: colours follow Fig. 6 (figS6_va250_trend_maps._VIOLIN_COLORS) for every dataset
+# 2026-10-09: colours follow Fig. 6 (figS7_va250_trend_maps._VIOLIN_COLORS) for every dataset
 # except DLESyM (not in Fig. 6): amip silver -> lightgray, ace2 (fixed CO2) silver -> #5954D6,
 # MD-1p5 #FEAE7C -> tab:orange; the others were already identical.
 MODEL_COLORS2 = {

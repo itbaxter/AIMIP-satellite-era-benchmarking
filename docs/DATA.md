@@ -14,7 +14,7 @@ scripts directory on Midway3, size in bytes, ensemble):
 | `ace2_era5_fixed_co2.zip` | ACE2-ERA5 fixed CO2 | 77 | 8.9 GB |
 | `neuralgcm_37member.zip` | NeuralGCM 37-member | 110 | 0.7 GB |
 | `qbo_u50_series.zip` | 50 hPa equatorial wind series for Figure 5 (ERA5, AIMIP emulators, ACE2-ERA5 fixed CO2) | 2 | 0.2 MB |
-| `emfc_cospectra.zip` | 250 hPa eddy momentum flux co-spectra for Figure S4 (ERA5, CESM2-WACCM AMIP, ACE2-ERA5, NeuralGCM, ArchesWeather-V2, ArchesWeatherGen-V2; one member each) | 6 | 16 MB |
+| `emfc_cospectra.zip` | 250 hPa eddy momentum flux co-spectra for Figure S6 (ERA5, CESM2-WACCM AMIP, ACE2-ERA5, NeuralGCM, ArchesWeather-V2, ArchesWeatherGen-V2; one member each) | 6 | 16 MB |
 | `md5sums.txt` | MD5 checksums of the five zips | | |
 
 All zips unpack into the data directory (`AIMIP_TRENDS_DATA`). The record is at

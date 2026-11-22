@@ -184,7 +184,7 @@ def regrid(da):
 # dispersion) are computed on the common NeuralGCM 2.8-deg grid (64 Gaussian lat x 128 lon, read
 # from data/monthly_streamfunction/hsf_va_ngcm_monthly_1981_2014.nc) after conservative
 # area-weighted regridding (xesmf "conservative_normed", periodic=True; cell edges at coordinate
-# midpoints, as figS8_psi250_trend_maps.to_common). Box indices (Gill couplet G,
+# midpoints, as figS9_psi250_trend_maps.to_common). Box indices (Gill couplet G,
 # node percentiles) stay on the native grids and GRID above.
 NGCM_GRID_FILE = os.path.join(BASE_DIR, "data", "monthly_streamfunction", "hsf_va_ngcm_monthly_1981_2014.nc")
 _G28 = {}

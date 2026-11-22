@@ -42,7 +42,7 @@ import matplotlib.pyplot as plt
 from matplotlib.gridspec import GridSpec
 
 import plot_va_jja_pattern_corr as v
-import figS6_va250_trend_maps as s5
+import figS7_va250_trend_maps as s5
 
 LAT0, LAT1 = 44.0, 64.0
 LON_W, LON_E = -60.0, 120.0

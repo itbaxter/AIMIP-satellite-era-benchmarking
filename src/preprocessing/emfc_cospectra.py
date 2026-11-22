@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Preprocessing for Figure S4: 250 hPa transient eddy momentum flux co-spectra in latitude and angular phase speed, DJFM, following
+"""Preprocessing for Figure S6: 250 hPa transient eddy momentum flux co-spectra in latitude and angular phase speed, DJFM, following
 Chen and Held (2007, GRL, doi:10.1029/2007GL031200) (2026-11-05, user request; corrected method for the SI EMFC figure).
 
 Chen and Held (2007): 120-day DJFM daily series per year at 250 hPa, Hanning taper, space-time co-spectra of (u, v)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure S4: SH DJFM 250 hPa transient eddy momentum flux convergence against latitude and angular
+"""Figure S6: SH DJFM 250 hPa transient eddy momentum flux convergence against latitude and angular
 phase speed, 1981-2014 trend (shading) and climatology (contours), following Chen and Held (2007, GRL) (2026-11-05).
 
 Input: <data>/emfc_cospectra/<source>_DJFM_ch07.nc from src/preprocessing/emfc_cospectra.py (co-spectral density S of

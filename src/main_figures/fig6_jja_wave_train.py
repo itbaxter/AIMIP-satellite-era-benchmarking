@@ -42,7 +42,7 @@ import cartopy.crs as ccrs
 
 import plot_va_jja_pattern_corr as v
 import plot_sh_djf_jet_shift_violin_era5zm as e5
-import figS6_va250_trend_maps as s5
+import figS7_va250_trend_maps as s5
 import plot_fig6_wavepath_profiles as wp
 
 # 2026-10-11 (user): panel c (pattern r with ERA5) removed from the manuscript version; --with-corr restores it.

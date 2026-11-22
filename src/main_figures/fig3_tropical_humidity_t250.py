@@ -64,7 +64,7 @@ FS_TITLE, FS_LABEL, FS_TICK, FS_LEG, FS_LETTER = 13, 11.5, 10.5, 9.5, 15
 # fig4 palette (MODEL_COLORS2)
 _C = ["#B80058", "#FF5CAA", "#EBAC23", "#B24502", "#008CF9", "#5954D6", "#00C6F8",
       "#00A76C", "#65FFC8", "#FEAE7C", "#EDC1F5", "#D163E6", "#00BBAD", "#878500"]
-# 2026-10-09: colours follow Fig. 6 (figS6_va250_trend_maps._VIOLIN_COLORS) for every dataset
+# 2026-10-09: colours follow Fig. 6 (figS7_va250_trend_maps._VIOLIN_COLORS) for every dataset
 # except DLESyM (Fig. 1 colour): amip silver -> lightgray, ACE2_FIXED silver -> #5954D6,
 # MD-1p5 #FEAE7C -> tab:orange, DLESyM #6A9AC8 -> #878500 (not plotted here).
 COLORS = {"amip": "lightgray", "amip_piforcing": _C[1], "NeuralGCM": _C[2], "NeuralGCM37": _C[2], "NeuralGCM-HRD": _C[3],

@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-Figure S5: JJA meridional wind (va) spatial trends at 250 hPa.
+Figure S8: JJA meridional wind (va) spatial trends at 250 hPa.
 Uses processed trend products in data/plev_trends and selects 250 hPa with nearest matching.
 """
 # Code-release layout: shared modules in src/common, figure scripts in src/main_figures and
@@ -13,7 +13,6 @@ for _d in ("supplementary_figures", "main_figures", "common"):
 import paths  # noqa: E402
 
 import os
-import sys
 import glob
 import numpy as np
 import xarray as xr
@@ -62,7 +61,6 @@ DATA_DIR = os.path.join(BASE_DIR, "data", "plev_trends")
 # (fig01 jet shift ta/ua, figS5 va maps, fig12 ESWJ u250 maps). Kept separate
 # from data/figures so the reordered panel set travels as one directory.
 OUTPUT_DIR = os.path.join(BASE_DIR, "data", "figures", "reordered_panels")
-WITH_PC1_PANEL = "--with-pc1" in sys.argv  # 2026-10-16: PC1 violin (old panel m) off by default
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 VAR = "va"
@@ -86,7 +84,7 @@ SELECTED_MODELS = [
     "ERA5",
     "AMIP",
     "AMIP_PIFORCING",
-    "NGCM",         # d — NeuralGCM (37-member)
+    "NGCM",         # d — NeuralGCM (37-member)  (2026-10-16: order matches Fig. S7)
     "NeuralGCM",    # e — NeuralGCM (AIMIP)
     "MD-1p5",       # f
     "ArchesWeather", # g
@@ -102,7 +100,7 @@ MODEL_PLOT_ORDER = [
     "ERA5",          # a
     "AMIP",          # b
     "AMIP_PIFORCING", # c
-    "NGCM",          # d — NeuralGCM (37-member)
+    "NGCM",          # d — NeuralGCM (37-member)  (2026-10-16: order matches Fig. S7)
     "NeuralGCM",     # e — NeuralGCM (AIMIP)
     "MD-1p5",        # f
     "ArchesWeather",  # g
@@ -131,236 +129,6 @@ MODEL_PLOT_NEW_ORDER = [
         "ACE2_FIXED",
         "DLESyM",
     ]
-
-# ---------------------------------------------------------------------------
-# Violin panel helpers (panel m from va_mode1_maps_pc1_trend_violin_reordered)
-# ---------------------------------------------------------------------------
-EOF_INPUT_GLOB  = os.path.join(BASE_DIR, "data", "plev_trends", "va*eofs_pcs.nc")
-ERA5_VTREND_PATH = os.path.join(BASE_DIR, "data", "plev_trends", "va_era5_jja_trend_clim_1981_2014.nc")
-_TARGET_PLEV_PA = 25_000.0
-_VIOLIN_KEY_MAP = {
-    "era5": "ERA5", "amip": "AMIP", "amip_piforcing": "AMIP_PIFORCING",
-    "ace2_37": "ACE2_37", "ace2_fixed": "ACE2_FIXED", "ngcm": "NGCM",
-    "neuralgcm": "NeuralGCM", "neuralgcm-hrd": "NeuralGCM-HRD",
-    "md-1p5": "MD-1p5", "ace2-era5": "ACE2-ERA5",
-    "archesweather": "ArchesWeather", "archesweathergen": "ArchesWeatherGen",
-    "cbottle-1-3": "cBottle-1-3", "dlesym": "DLESyM",
-}
-_VIOLIN_ORDER = [
-    "ERA5", "AMIP", "AMIP_PIFORCING", "NGCM", "NeuralGCM", "NeuralGCM-HRD",
-    "ACE2-ERA5", "ACE2_37", "ACE2_FIXED", "MD-1p5",
-    "ArchesWeather", "ArchesWeatherGen", "cBottle-1-3", "DLESyM",
-]
-_VIOLIN_DISPLAY = {
-    "AMIP_PIFORCING": "AMIP-\npiForcing", "ACE2_37": "ACE2-\nERA5\n(full)",
-    "ACE2_FIXED": "ACE2-\nERA5\n(fixed)", "ACE2-ERA5": "ACE2-\nERA5",
-    "NGCM": "Neural\nGCM", "NeuralGCM": "Neural\nGCM\n(AIMIP)",
-    "NeuralGCM-HRD": "Neural\nGCM-\nHRD",
-    "ArchesWeather": "Arches\nWeather\n-V2", "ArchesWeatherGen": "Arches\nWeather\nGen-V2",
-    "cBottle-1-3": "cBottle\n-1-3",
-}
-_VIOLIN_COLORS = {
-    "ERA5": "k", "AMIP": "lightgray", "AMIP_PIFORCING": "#FF5CAA",
-    "NGCM": "#EBAC23", "NeuralGCM": "#EBAC23", "NeuralGCM-HRD": "#B24502",
-    "ACE2_37": "#008CF9", "ACE2_FIXED": "#5954D6", "ACE2-ERA5": "#00C6F8",
-    "MD-1p5": "tab:orange", "ArchesWeather": "#EDC1F5",
-    "ArchesWeatherGen": "#D163E6", "cBottle-1-3": "#00BBAD", "DLESyM": "#878500",
-}
-# 2026-11-04: colour-blind-safe palette, one colour per model in every figure (aimip_palette.py)
-import sys as _sys
-import aimip_palette  # noqa: E402
-import matplotlib as _mpl  # noqa: E402
-aimip_palette.recolor(_VIOLIN_COLORS, "s5")
-_mpl.rcParams["legend.handlelength"] = aimip_palette.LEGEND_HANDLELENGTH
-
-
-def _violin_dataset_key(nc_path):
-    raw = os.path.basename(nc_path).replace("_eofs_pcs.nc", "").removeprefix("va_")
-    raw = raw.replace("_jja_aimip_europe_vwind_eofs_1981_2014", "")
-    raw = raw.replace("_jja_europe_vwind_eofs_1981_2014", "")
-    return _VIOLIN_KEY_MAP.get(raw.lower(), raw)
-
-
-def _pc_slope_decade(y, years):
-    valid = np.isfinite(y) & np.isfinite(years)
-    if valid.sum() < 3:
-        return np.nan
-    return float(np.polyfit(years[valid], y[valid], 1)[0] * 10.0)
-
-
-def _load_era5_v250_trend():
-    with xr.open_dataset(ERA5_VTREND_PATH) as ds:
-        sl = ds["slope"]
-        if "member_id" in sl.dims:
-            sl = sl.mean("member_id")
-        for lev_name in ("plev", "lev", "level"):
-            if lev_name in sl.dims:
-                lv = sl[lev_name].values
-                tgt = _TARGET_PLEV_PA if np.nanmax(np.abs(lv)) > 2000 else _TARGET_PLEV_PA / 100.0
-                sl = sl.sel({lev_name: tgt}, method="nearest").drop_vars(lev_name, errors="ignore")
-                break
-        if float(sl["lon"].max()) > 180:
-            sl = sl.assign_coords(lon=(((sl["lon"] + 180) % 360) - 180)).sortby("lon")
-        sl = sl.sortby("lat")
-        return sl.load()
-
-
-def _load_eof_pc1_trends(era5_v250):
-    MAP_LAT = (20.0, 80.0)
-    MAP_LON = (-60.0, 120.0)
-    result = {}
-    for nc_path in sorted(glob.glob(EOF_INPUT_GLOB)):
-        key = _violin_dataset_key(nc_path)
-        try:
-            with xr.open_dataset(nc_path) as ds:
-                if key in ("AMIP", "AMIP_PIFORCING"):   # 2026-10-12: same member screen as the maps
-                    ds = screen_amip_members(ds, key + " PC1", var="pc")
-                eof = ds["eof"]
-                pc  = ds.get("pc", ds.get("pcs"))
-                if pc is None:
-                    continue
-                if "member_id" in eof.dims:
-                    eof = eof.mean("member_id")
-                mode_dim    = next(d for d in eof.dims if "mode" in d.lower())
-                pc_mode_dim = next(d for d in pc.dims  if "mode" in d.lower())
-                eof0 = eof.isel({mode_dim: 0})
-                pc0  = pc.isel({pc_mode_dim: 0})
-                if "plev" in eof0.dims:
-                    lv  = eof0["plev"].values
-                    tgt = _TARGET_PLEV_PA if np.nanmax(np.abs(lv)) > 2000 else _TARGET_PLEV_PA / 100.0
-                    eof0 = eof0.sel(plev=tgt, method="nearest").drop_vars("plev", errors="ignore")
-                vmax = float(np.nanmax(np.abs(eof0.values))) if np.isfinite(eof0.values).any() else 0.0
-                if vmax > 0:
-                    eof0 = eof0 / vmax
-                    pc0  = pc0 * vmax
-                lat_dim = next(d for d in eof0.dims if "lat" in d.lower())
-                lon_dim = next(d for d in eof0.dims if "lon" in d.lower())
-                # Ensure (lat, lon) order before indexing
-                eof0 = eof0.transpose(lat_dim, lon_dim)
-                raw_lons = eof0[lon_dim].values
-                std_lons = (raw_lons + 180) % 360 - 180 if raw_lons.max() > 180 else raw_lons
-                era5_interp = era5_v250.interp(lat=eof0[lat_dim].values, lon=std_lons, method="linear")
-                mask = (
-                    (eof0[lat_dim].values >= MAP_LAT[0]) & (eof0[lat_dim].values <= MAP_LAT[1])
-                )[:, None] & (
-                    (std_lons >= MAP_LON[0]) & (std_lons <= MAP_LON[1])
-                )[None, :]
-                ef = eof0.values[mask]; er = era5_interp.values[mask]
-                valid = np.isfinite(ef) & np.isfinite(er)
-                if valid.sum() >= 5:
-                    r = np.corrcoef(ef[valid], er[valid])[0, 1]
-                    if np.isfinite(r) and r < 0:
-                        pc0 = -pc0
-                t = pc0["time"].values
-                try:
-                    years = pc0["time"].dt.year.values.astype(float)
-                except AttributeError:
-                    years = np.array([getattr(tt, "year", float(str(tt).split("-")[0])) for tt in t], dtype=float)
-                if "member_id" in pc0.dims:
-                    slopes = [_pc_slope_decade(np.asarray(pc0.sel(member_id=m).values, dtype=float), years)
-                              for m in pc0["member_id"].values]
-                    result[key] = np.array(slopes, dtype=float)
-                else:
-                    result[key] = np.array([_pc_slope_decade(np.asarray(pc0.values, dtype=float), years)],
-                                           dtype=float)
-        except Exception as e:
-            print(f"  violin: {key}: skip ({e})")
-    return result
-
-
-def _draw_violin_panel(ax, trend_samples, panel_label,
-                       ylabel="European wavetrain\nPC1 trend (m s$^{-1}$ decade$^{-1}$)",
-                       title="European Wavetrain PC1 Trends (1981-2014)", keys=None,
-                       sig=None, sig_label=None, marker_style=None):
-    # keys: fixed category order/slots (e.g. shared across stacked panels); a
-    # key with no data leaves an empty slot instead of shifting the others.
-    # sig (2026-10-09): optional dict key -> boolean array aligned with
-    # trend_samples[key]; True -> filled marker (current style), False -> open
-    # marker (facecolor none, edgecolor = model colour). sig=None is unchanged.
-    # marker_style (2026-10-09): None = model-coloured markers (default, unchanged);
-    # "gray_sig" = grey edge ("0.4", lw 0.6) on every member, grey fill ("0.5", alpha 0.8)
-    # where sig is True, no fill where False; "gray_open" = grey edge, no fill, for all.
-    # "edge_sig" = grey edge on every member, fill = the violin colour where sig is True,
-    # no fill where False; "edge_fill" = grey edge, violin-colour fill for all members.
-    # sig_label: optional legend text for the filled marker (default none; the
-    # filled/open meaning is stated in the captions).
-    if keys is None:
-        keys = [k for k in _VIOLIN_ORDER if k in trend_samples and k != "ERA5"
-                and trend_samples[k].size and np.isfinite(trend_samples[k]).any()]
-    empty = np.array([])
-    vals   = [trend_samples.get(k, empty)[np.isfinite(trend_samples.get(k, empty))] for k in keys]
-    if sig is not None:
-        sigs = [np.asarray(sig.get(k, np.ones(trend_samples.get(k, empty).size, bool)),
-                           dtype=bool)[np.isfinite(trend_samples.get(k, empty))] for k in keys]
-    colors = [_VIOLIN_COLORS.get(k, "0.5") for k in keys]
-    multi  = [i for i, v in enumerate(vals) if v.size > 1]
-    if multi:
-        vp = ax.violinplot([vals[i] for i in multi], positions=[i + 1 for i in multi],
-                           showmeans=True, showextrema=False, showmedians=False, widths=0.7)
-        for body, i in zip(vp["bodies"], multi):
-            body.set_facecolor(colors[i]); body.set_edgecolor("k")
-            body.set_linewidth(0.5); body.set_alpha(0.4)
-        vp["cmeans"].set_color("k"); vp["cmeans"].set_linewidth(1.5)
-    rng = np.random.default_rng(123)
-    for i, (arr, c) in enumerate(zip(vals, colors), start=1):
-        if arr.size == 0:
-            continue
-        x = rng.normal(i, 0.04, size=arr.size) if arr.size > 1 else np.array([i])
-        if marker_style in ("edge_sig", "edge_fill"):
-            sg = (np.ones(arr.size, bool) if marker_style == "edge_fill"
-                  else (sigs[i - 1] if sig is not None else np.zeros(arr.size, bool)))
-            if sg.any():
-                ax.scatter(x[sg], arr[sg], facecolor=mpl.colors.to_rgba(c, 0.85),
-                           edgecolor="0.4", linewidth=0.6, s=22, zorder=3)
-            if (~sg).any():
-                ax.scatter(x[~sg], arr[~sg], facecolor="none", edgecolor="0.4",
-                           linewidth=0.6, s=22, zorder=3)
-        elif marker_style in ("gray_sig", "gray_open"):
-            sg = (sigs[i - 1] if (sig is not None and marker_style == "gray_sig")
-                  else np.zeros(arr.size, bool))
-            if sg.any():
-                ax.scatter(x[sg], arr[sg], facecolor="0.5", alpha=0.8, edgecolor="0.4",
-                           linewidth=0.6, s=22, zorder=3)
-            if (~sg).any():
-                ax.scatter(x[~sg], arr[~sg], facecolor="none", edgecolor="0.4",
-                           linewidth=0.6, s=22, zorder=3)
-        elif sig is None:
-            ax.scatter(x, arr, color=c, alpha=0.55, edgecolor="k", linewidth=0.4, s=22, zorder=3)
-        else:
-            sg = sigs[i - 1]
-            if sg.any():
-                ax.scatter(x[sg], arr[sg], color=c, alpha=0.55, edgecolor="k", linewidth=0.4,
-                           s=22, zorder=3)
-            if (~sg).any():
-                ax.scatter(x[~sg], arr[~sg], facecolor="none", edgecolor=c, alpha=0.9,
-                           linewidth=0.9, s=22, zorder=3)
-        if arr.size > 1:
-            m  = float(np.nanmean(arr))
-            lo = m - float(np.nanpercentile(arr, 5))
-            hi = float(np.nanpercentile(arr, 95)) - m
-            ax.errorbar(i, m, yerr=[[lo], [hi]], color="k", alpha=0.85,
-                        lw=1.0, capsize=4, capthick=1.2, zorder=4)
-    era5 = trend_samples.get("ERA5")
-    if era5 is not None and era5.size:
-        ax.axhline(float(np.nanmean(era5[np.isfinite(era5)])),
-                   color="k", lw=1.6, alpha=0.85, label="ERA5", zorder=2)
-        if sig_label is None:
-            ax.legend(frameon=False, fontsize=8, loc="upper left", bbox_to_anchor=(0.0, 0.88))
-    if sig is not None and sig_label is not None:
-        ax.scatter([], [], color="0.5", alpha=0.55, edgecolor="k", linewidth=0.4, s=22,
-                   label=sig_label)
-        ax.legend(frameon=False, fontsize=8, loc="upper left", bbox_to_anchor=(0.0, 0.88))
-    ax.axhline(0.0, color="k", lw=0.8, ls=":", alpha=0.6)
-    ax.set_xlim(0.5, len(keys) + 0.5)
-    ax.set_xticks(np.arange(1, len(keys) + 1))
-    ax.set_xticklabels([_VIOLIN_DISPLAY.get(k, k) for k in keys], fontsize=8.5)
-    ax.tick_params(axis="y", labelsize=11)
-    ax.set_ylabel(ylabel, fontsize=11)
-    ax.set_title(title, fontsize=12, weight="bold")
-    ax.grid(axis="y", alpha=0.3, ls=":")
-    ax.text(-0.045, 1.04, panel_label, transform=ax.transAxes, fontsize=11, weight="bold")
-# ---------------------------------------------------------------------------
-
 
 def _curate_model_names(data, selected_models=None, model_plot_order=None):
     available = list(data.keys())
@@ -869,57 +637,6 @@ def _plot_pairwise_corr_matrix(ax, corr_matrix, ordered_names):
     return mesh
 
 
-# ---------------------------------------------------------------------------
-# 2026-10-12: AMIP / AMIP-piForcing member screening for S7 (this script) and S8
-# (figS7_va250_trend_maps_best_member.py imports it). run_f1.py keeps forcing variant f1 minus
-# amip_member_filter.EXCLUDE_MEMBERS when the file is opened, but it applied neither
-# plot_fig6_wavepath_profiles.EXCLUDE nor a test for empty members, so the 118-member f1 va
-# ensemble still held 15 GISS-E2-1-G members with an all-NaN trend and the broken
-# CESM2-WACCM-FV2_r2i1p1f1 run. This is the screen plot_va_jja_pattern_corr.load applies for
-# Figure 5 and S9: keep a member only if it is f1, is not in wp.EXCLUDE or amf.EXCLUDE_MEMBERS,
-# and its field is neither all-NaN nor all-zero. Counts are printed by model.
-# ---------------------------------------------------------------------------
-def screen_amip_members(ds, name, var="slope"):
-    import amip_member_filter as amf
-    from plot_fig6_wavepath_profiles import EXCLUDE as WP_EXCLUDE
-    if "member_id" not in ds.dims:
-        return ds
-    labels = amf.labels_for(ds)
-    if labels is None:
-        raise ValueError(f"{name}: member labels unrecoverable; cannot screen members")
-    field = ds[var]
-    keep, dropped = [], []
-    for i, lab in enumerate(labels):
-        x = np.asarray(field.isel(member_id=i).values, dtype=float)
-        if amf.forcing_index(lab) != 1:
-            why = "not f1"
-        elif lab in WP_EXCLUDE or amf.excluded(lab):
-            why = "EXCLUDE"
-        elif not np.isfinite(x).any():
-            why = "all-NaN"
-        elif np.nanmax(np.abs(x)) == 0:
-            why = "all-zero"
-        else:
-            keep.append(i)
-            continue
-        dropped.append((lab, why))
-    models = sorted({str(l).split("_")[0] for l in labels})
-    print(f"  [screen] {name} ({var}): kept {len(keep)} of {len(labels)} members")
-    for m in models:
-        k = sum(1 for i in keep if str(labels[i]).split("_")[0] == m)
-        d = [w for l, w in dropped if str(l).split("_")[0] == m]
-        if d:
-            why = ", ".join(f"{d.count(w)} {w}" for w in sorted(set(d)))
-            print(f"    {m:<20} kept {k:>3}  dropped {len(d):>3} ({why})")
-        else:
-            print(f"    {m:<20} kept {k:>3}")
-    out = ds.isel(member_id=keep)
-    out.attrs["member_labels"] = ",".join(str(labels[i]) for i in keep)
-    out.attrs["member_screen"] = ("f1, minus plot_fig6_wavepath_profiles.EXCLUDE and "
-                                  "amip_member_filter.EXCLUDE_MEMBERS, minus all-NaN/all-zero fields")
-    return out
-
-
 def _standard_sources():
     out = {}
     source_candidates = {
@@ -938,7 +655,8 @@ def _standard_sources():
             if os.path.exists(p):
                 try:
                     out[display_name] = xr.open_dataset(p)
-                    if display_name in ("AMIP", "AMIP_PIFORCING"):   # 2026-10-12 member screen
+                    if display_name in ("AMIP", "AMIP_PIFORCING"):   # 2026-10-12 member screen, shared with S7
+                        from figS7_va250_trend_maps import screen_amip_members
                         out[display_name] = screen_amip_members(out[display_name], display_name)
                     loaded = True
                     break
@@ -962,11 +680,14 @@ def _aimip_sources():
     return out
 
 
-def _plot_map(ax, ds, title, panel_label, cmap, era5_rank_mask=None, use_era5_p_stipple=False):
+def _plot_map(ax, ds, title, panel_label, cmap, era5_rank_mask=None, use_era5_p_stipple=False, member_index=None):
     try:
         slope_field = ds["slope"]
         if "member_id" in slope_field.dims:
-            slope_field = slope_field.mean("member_id")
+            if member_index is not None:
+                slope_field = slope_field.isel(member_id=member_index)
+            else:
+                slope_field = slope_field.mean("member_id")
         slope = slope_field * 34 #N_YEARS
         lat = "lat"
         lon = "lon"
@@ -1074,6 +795,7 @@ def main():
         raise ValueError("ERA5 is required to compute spatial correlations")
 
     corr_stats = {}
+    best_member = {}
     summary_fields = {}
     era5_slope = regridded["ERA5"]["slope"]
     if "member_id" in era5_slope.dims:
@@ -1100,20 +822,22 @@ def main():
             model_slope_mean = model_slope
 
         summary_fields[name] = model_slope_mean
-        corr_stats[name] = _safe_corr_with_era5_land_60s60n(name, model_slope_mean, era5_slope)
+        #corr_stats[name] = _safe_corr_with_era5_land_60s60n(name, model_slope_mean, era5_slope, land_mask)
 
-        # if "member_id" in model_slope.dims and model_slope.sizes.get("member_id", 0) >= 2:
-        #     corr_max = -1
-        #     j = 0
-        #     for i, member in enumerate(model_slope.coords.get("member_id", []).values):
-        #         corr_member = _safe_corr_with_era5_land_60s60n(name, model_slope.sel(member_id=member), era5_slope)[0]
-        #         if (corr_member) >= (corr_max):
-        #             corr_max = corr_member
-        #             j = i
-        #     corr_stats[name] = _safe_corr_with_era5_land_60s60n(name, model_slope.isel(member_id=j), era5_slope)
-        #     model_slope_mean = model_slope.isel(member_id=j) if "member_id" in model_slope.dims else model_slope
-        # else:
-        #     corr_stats[name] = _safe_corr_with_era5_land_60s60n(name, model_slope_mean, era5_slope)
+        if "member_id" in model_slope.dims and model_slope.sizes.get("member_id", 0) >= 2:
+            corr_max = -1
+            j = 0
+            for i, member in enumerate(model_slope.coords.get("member_id", []).values):
+                corr_member = _safe_corr_with_era5_land_60s60n(name, model_slope.sel(member_id=member), era5_slope)[0]
+                print(corr_member)
+                if (corr_member) >= (corr_max):
+                    corr_max = corr_member
+                    j = i
+            corr_stats[name] = _safe_corr_with_era5_land_60s60n(name, model_slope.isel(member_id=j), era5_slope)
+            best_member[name] = j
+            model_slope_mean = model_slope.isel(member_id=j) if "member_id" in model_slope.dims else model_slope
+        else:
+            corr_stats[name] = _safe_corr_with_era5_land_60s60n(name, model_slope_mean, era5_slope)
 
     # has_era5_top_row = len(names) > 0 and names[0] == "ERA5"
     has_era5_top_row = False
@@ -1140,21 +864,17 @@ def main():
         n = len(names_rest)
         ncols = max(1, int(np.round(np.sqrt(n))))
         nrows_rest = int(np.ceil(n / ncols))
-        # Extra row at bottom for the PC1 violin panel (panel m) only with --with-pc1
-        # (2026-10-16, user: panel m removed from the manuscript SI; Fig. 5b supersedes it).
-        _extra = 1 if (WITH_PC1_PANEL and VAR == "va") else 0
-        fig = plt.figure(figsize=(8, 8 + 3.5 * _extra))
+        fig = plt.figure(figsize=(8, 8))
         gs = GridSpec(
-            nrows_rest + _extra,
+            nrows_rest,
             ncols,
             figure=fig,
-            height_ratios=[1] * nrows_rest + [1.5] * _extra,
             left=0.04,
             right=0.94,
             top=0.93,
-            bottom=0.06,
+            bottom=0.10,
             wspace=0.12,
-            hspace=0.20,
+            hspace=0.12,
         )
 
     if VAR == "tas" or VAR == 'va':
@@ -1225,7 +945,10 @@ def main():
                 panel_labels[panel_idx],
                 cmap,
                 era5_rank_mask=era5_rank_masks.get(name),
-                use_era5_p_stipple=(name == "ERA5"),
+                use_era5_p_stipple=False,
+                # Per-model best member. Previously the stale loop variable j
+                # (last model's best index) was applied to every panel.
+                member_index = None if name in ["ERA5"] else best_member.get(name),
             )
             xticks = np.arange(-60, 121, 30)
             yticks = np.arange(20, 81, 20)
@@ -1280,33 +1003,18 @@ def main():
 
     # Add colorbar only if we have at least one successful plot
     if im is not None and successful_plots:
-        cax = fig.add_axes([0.945, 0.30, 0.012, 0.55] if has_era5_top_row else [0.945, 0.36, 0.012, 0.50])
+        cax = fig.add_axes([0.945, 0.12, 0.012, 0.65] if has_era5_top_row else [0.945, 0.18, 0.012, 0.64])
         cb = plt.colorbar(im, cax=cax, drawedges=True)
         if VAR == "tas":
-            cb.set_label(f"2m Temperature trend (K / 34 yr)", fontsize=11)
+            cb.set_label(f"2m Temperature trend (K / 34 yr)", fontsize=8)
         elif VAR == "va":
-            cb.set_label(f"{SEASON.upper()} {TARGET_PLEV_HPA} hPa meridional wind trend (m s$^{{-1}}$ / {N_YEARS} yr)", fontsize=11)
+            cb.set_label(f"{SEASON.upper()} {TARGET_PLEV_HPA} hPa meridional wind trend (m s$^{{-1}}$ / {N_YEARS} yr)", fontsize=8)
         elif VAR == "huss":
-            cb.set_label(f"{VAR.lower()} trend (g/kg / 34 yr)", fontsize=11)
-        cb.ax.tick_params(labelsize=11)
+            cb.set_label(f"{VAR.lower()} trend (g/kg / 34 yr)", fontsize=8)
+        cb.ax.tick_params(labelsize=8)
 
-    # Panel m: violin of PC1 trends (moved from va_mode1_maps_pc1_trend_violin_reordered)
-    if not has_era5_top_row and VAR == "va" and WITH_PC1_PANEL:
-        try:
-            print("Loading ERA5 v250 trend for violin orientation ...")
-            era5_v250 = _load_era5_v250_trend()
-            print("Computing PC1 trends from EOF files ...")
-            violin_trends = _load_eof_pc1_trends(era5_v250)
-            if violin_trends:
-                ax_violin = fig.add_subplot(gs[nrows_rest, :])
-                _draw_violin_panel(ax_violin, violin_trends, panel_labels[panel_idx])
-            else:
-                print("  No violin data available — skipping violin panel")
-        except Exception as e:
-            print(f"  Violin panel failed: {e}")
-
-    out_png = os.path.join(OUTPUT_DIR, f"figS5_{VAR}_{SEASON}_{TARGET_PLEV_HPA}hPa_300E_120E_20_80N_spatial_trends_reordered.png")
-    out_pdf = os.path.join(OUTPUT_DIR, f"figS5_{VAR}_{SEASON}_{TARGET_PLEV_HPA}hPa_300E_120E_20_80N_spatial_trends_reordered.pdf")
+    out_png = os.path.join(OUTPUT_DIR, f"figS5_{VAR}_{SEASON}_{TARGET_PLEV_HPA}hPa_300E_120E_20_80N_spatial_trends_best_reordered.png")
+    out_pdf = os.path.join(OUTPUT_DIR, f"figS5_{VAR}_{SEASON}_{TARGET_PLEV_HPA}hPa_300E_120E_20_80N_spatial_trends_best_reordered.pdf")
     plt.savefig(out_png, dpi=300, bbox_inches="tight")
     plt.savefig(out_pdf, dpi=300, bbox_inches="tight")
     print(f"Saved: {out_png}")
@@ -1330,8 +1038,8 @@ def main():
         cb_corr = fig_corr.colorbar(corr_mesh, ax=ax_corr, shrink=0.9, pad=0.02)
         cb_corr.set_label("Spatial correlation", fontsize=8)
         cb_corr.ax.tick_params(labelsize=8)
-    out_corr_png = os.path.join(OUTPUT_DIR, f"figS5_{VAR}_{SEASON}_{TARGET_PLEV_HPA}hPa_pairwise_spatialcorr_matrix.png")
-    out_corr_pdf = os.path.join(OUTPUT_DIR, f"figS5_{VAR}_{SEASON}_{TARGET_PLEV_HPA}hPa_pairwise_spatialcorr_matrix.pdf")
+    out_corr_png = os.path.join(OUTPUT_DIR, f"figS5_{VAR}_{SEASON}_{TARGET_PLEV_HPA}hPa_pairwise_spatialcorr_matrix_best.png")
+    out_corr_pdf = os.path.join(OUTPUT_DIR, f"figS5_{VAR}_{SEASON}_{TARGET_PLEV_HPA}hPa_pairwise_spatialcorr_matrix_best.pdf")
     fig_corr.savefig(out_corr_png, dpi=300, bbox_inches="tight")
     fig_corr.savefig(out_corr_pdf, dpi=300, bbox_inches="tight")
     plt.close(fig_corr)

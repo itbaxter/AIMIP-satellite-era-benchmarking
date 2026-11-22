@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-Figure S3: Surface air temperature (tas) spatial trends (lat x lon) for each model.
+Figure S1: Surface air temperature (tas) spatial trends (lat x lon) for each model.
 Uses processed trend products in scripts/aimip/data/surface_trends.
 """
 # Code-release layout: shared modules in src/common, figure scripts in src/main_figures and

@@ -18,7 +18,7 @@ grid, and AR(1) extrapolates that to a decorrelation length longer than the
 domain (n_eff < 1). Longitude is not treated as periodic, which errs on the
 conservative side for global fields.
 
-Used by plot_fig12_eswj_reordered*.py, figS6_va250_trend_maps*.py,
+Used by plot_fig12_eswj_reordered*.py, figS7_va250_trend_maps*.py,
 plot_fig6_streamfunction_reordered.py, plot_fig_colQ*_spatial.py,
 figS2_huss_trend_maps.py.
 """

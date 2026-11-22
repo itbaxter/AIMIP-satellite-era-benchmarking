@@ -60,11 +60,11 @@ restricts AMIP to f1 members before calling a plotting script, for example
 | S1 Near-surface temperature maps | `supplementary_figures/figS1_tas_trend_maps.py` | |
 | S2 Near-surface humidity maps | `supplementary_figures/figS2_huss_trend_maps.py` | |
 | S3 Zonal-mean specific humidity | `supplementary_figures/figS3_hus_zonal_mean_trends.py` | run through `run_f1.py` |
-| S4 Eddy momentum flux co-spectra | `supplementary_figures/figS4_emfc_cospectra.py` | inputs from `src/preprocessing/emfc_cospectra.py` |
-| S5, S9 Zonal-mean temperature and zonal wind | `supplementary_figures/figS5_figS9_ta_ua_zonal_mean_trends.py` | run through `run_f1.py` |
-| S6 JJA 250 hPa meridional wind maps | `supplementary_figures/figS6_va250_trend_maps.py` | run through `run_f1.py` |
-| S7 As S6, best member | `supplementary_figures/figS7_va250_trend_maps_best_member.py` | run through `run_f1.py` |
-| S8 250 hPa stream function maps | `supplementary_figures/figS8_psi250_trend_maps.py` | |
+| S4, S5 Zonal-mean zonal wind and temperature | `supplementary_figures/figS4_figS5_ua_ta_zonal_mean_trends.py` | run through `run_f1.py` |
+| S6 Eddy momentum flux co-spectra | `supplementary_figures/figS6_emfc_cospectra.py` | inputs from `src/preprocessing/emfc_cospectra.py` |
+| S7 JJA 250 hPa meridional wind maps | `supplementary_figures/figS7_va250_trend_maps.py` | run through `run_f1.py` |
+| S8 As S7, best member | `supplementary_figures/figS8_va250_trend_maps_best_member.py` | run through `run_f1.py` |
+| S9 250 hPa stream function maps | `supplementary_figures/figS9_psi250_trend_maps.py` | |
 
 Numbers quoted in the text come from `src/text_numbers/`: `kp2_p5_95_table_noMD_20261104.py` (pooled 5th-95th
 percentile ranges and width ratios), `fig1_pct_20261014.py` (land ranges), `gill_p5_95_20261015.py` (Gill couplet

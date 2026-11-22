@@ -45,7 +45,7 @@ import cartopy.crs as ccrs
 
 import plot_fig6_wavepath_profiles as wp
 import plot_sh_djf_jet_shift_violin_era5zm as e5   # sets the manuscript ACE2 display names
-import figS6_va250_trend_maps as s5
+import figS7_va250_trend_maps as s5
 import psi_node_percentiles_box as pb
 
 OUT_DIR = wp.OUT_DIR

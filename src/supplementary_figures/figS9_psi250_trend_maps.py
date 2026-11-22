@@ -22,7 +22,7 @@ broken AMIP member CESM2-WACCM-FV2_r2i1p1f1 and the all-zero AMIP-piForcing GISS
 member are excluded (see plot_fig6_wavepath_profiles.EXCLUDE). ERA5 annual means are read
 one year at a time.
 
-    python figS8_psi250_trend_maps.py
+    python figS9_psi250_trend_maps.py
 """
 # Code-release layout: shared modules in src/common, figure scripts in src/main_figures and
 # src/supplementary_figures; input and output locations in src/common/paths.py.

@@ -96,7 +96,7 @@ _PALETTE = [
     # "#D163E6",  # 10 — cBottle-1-3
 ]
 
-# 2026-10-09: colours follow Fig. 6 (figS6_va250_trend_maps._VIOLIN_COLORS) for every dataset
+# 2026-10-09: colours follow Fig. 6 (figS7_va250_trend_maps._VIOLIN_COLORS) for every dataset
 # except DLESyM (Fig. 1 colour): AMIP gray -> lightgray, NeuralGCM (37 members) gray -> #EBAC23
 # (identical to NeuralGCM-AIMIP, as in Fig. 6), ACE2 fixed CO2 gray -> #5954D6, MD-1p5 -> tab:orange.
 COLORS = {

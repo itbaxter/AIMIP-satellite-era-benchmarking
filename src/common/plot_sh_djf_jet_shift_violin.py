@@ -8,7 +8,7 @@ SH DJF jet-shift indices as two violin + scatter rows (figS5 panel-m style).
 each as an OLS trend over DJF 1981-2014 (season year Y = Dec(Y-1)+Jan(Y)+Feb(Y),
 so Dec 1980 - Feb 2014), per 34 yr. One dot per member; violins for
 ensembles; ERA5 as a horizontal line. Panel styling is shared with figS5 panel m
-through figS6_va250_trend_maps._draw_violin_panel.
+through figS7_va250_trend_maps._draw_violin_panel.
 
 Why not panel c's numbers: the files behind panel c are mostly 1981-2020 fits
 (ERA5, NeuralGCM, both ACE2 ensembles, all AIMIP models; n=40 from r/stderr),
@@ -51,7 +51,7 @@ BASE_DIR = paths.CTB_DIR
 sys.path.insert(0, BASE_DIR)
 
 import plot_fig1_poleward_jet_shift_scatter as f1s  # noqa: E402
-from figS6_va250_trend_maps import _draw_violin_panel  # noqa: E402
+from figS7_va250_trend_maps import _draw_violin_panel  # noqa: E402
 
 OUTPUT_DIR = os.path.join(BASE_DIR, "data", "figures", "reordered_panels")
 OLD_TS_DIR = os.path.join(f1s.DATA_DIR, "domain_timeseries")

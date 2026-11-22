@@ -1,5 +1,5 @@
 """Hilbert envelope of the JJA 250 hPa meridional-wind trend (1981-2014) for ERA5, CMIP6 AMIP/AMIP-piForcing and the
-AIMIP models, from the per-member trend products used by figS7_va250_trend_maps_best_member.py (data/plev_trends).
+AIMIP models, from the per-member trend products used by figS8_va250_trend_maps_best_member.py (data/plev_trends).
 
 For each member: take the trend map (slope) at 250 hPa, remove the zonal mean at each latitude, and take the magnitude
 of the analytic signal along longitude (scipy.signal.hilbert, periodic in longitude), which gives the local amplitude of

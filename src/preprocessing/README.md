@@ -4,7 +4,7 @@ These scripts build the intermediate files in the Zenodo archive (doi:10.5281/ze
 reanalysis and CMIP6 output. They ran on Midway3 next to the raw data and read the raw-data locations set in
 `src/common/paths.py`. Each subdirectory corresponds to one of the original working directories:
 `climtrendbench/` to `ClimTrendBench/main` (writes under `paths.CTB_DIR`), `aimip/` to `aimip` (writes under
-`paths.AIMIP_DIR`) and `process_ai/` to `process_AI`. The three scripts at the top level build the QBO and Figure S4
+`paths.AIMIP_DIR`) and `process_ai/` to `process_AI`. The three scripts at the top level build the QBO and Figure S6
 inputs.
 
 The scripts are included as they were run. The list holds every script in those working directories that writes data
@@ -15,7 +15,7 @@ several `process_trends_surface*` variants). The figure scripts' docstrings name
 
 | Script | Archived folders it names | Description |
 |---|---|---|
-| `emfc_cospectra.py` | emfc_cospectra | Preprocessing for Figure S4: 250 hPa transient eddy momentum flux co-spectra in latitude and angular phase speed, DJFM, following |
+| `emfc_cospectra.py` | emfc_cospectra | Preprocessing for Figure S6: 250 hPa transient eddy momentum flux co-spectra in latitude and angular phase speed, DJFM, following |
 | `qbo_u50_ace2_fixed_co2.py` | aimip_qbo | ACE2-ERA5 fixed-CO2 ensemble (CO2 held at its climatology, ACE2_rs2_co2_clima), first 5 members (the 5 earliest |
 | `qbo_u50_aimip_era5.py` | aimip_qbo | Monthly zonal-mean u at 50 hPa, cos(lat)-weighted over 10S-10N, 1980-2024, for ERA5 and every member of the AIMIP |
 

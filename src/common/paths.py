@@ -19,7 +19,7 @@ NGCM_RAW_DIR       raw NeuralGCM 37-member output (zarr, one store per initial d
 ARCHES_RAW_DIR     ArchesWeather-V2 and ArchesWeatherGen-V2 members run by the authors (daily states)
 CMIP6_DIR          CMIP6 AMIP and AMIP-piForcing output regridded to 180x360 and 121x240
 REANALYSIS_DIR     tropical-mean ERA5, MERRA-2 and JRA-3Q series (CSV) for Figure 3
-ERA5_DAILY_DIR     daily ERA5 250 hPa u and v on the 2.8-degree grid, for the Figure S4 co-spectra
+ERA5_DAILY_DIR     daily ERA5 250 hPa u and v on the 2.8-degree grid, for the Figure S6 co-spectra
 """
 import os
 
