@@ -37,11 +37,6 @@ Unpack the Zenodo archive ([10.5281/zenodo.24414264](https://doi.org/10.5281/zen
 export AIMIP_TRENDS_DATA=/path/to/zenodo/data
 ```
 
-The archive keeps the layout of the original working directories, `ClimTrendBench/main/data/...` and
-`aimip/version_01/...`, under that directory. Figures are written to `ClimTrendBench/main/figures/` (Figure 1 to
-`aimip/version_01/figures/`). Scripts that also read raw AIMIP, CMIP6 or reanalysis files take those locations from `src/common/paths.py` too;
-see `docs/DATA_PATHS.md`.
-
 ## Figures and the scripts that make them
 
 Run each script with Python from any directory; the scripts find `src/common` themselves. `src/common/run_f1.py`
@@ -65,10 +60,6 @@ restricts AMIP to f1 members before calling a plotting script, for example
 | S7 JJA 250 hPa meridional wind maps | `supplementary_figures/figS7_va250_trend_maps.py` | run through `run_f1.py` |
 | S8 As S7, best member | `supplementary_figures/figS8_va250_trend_maps_best_member.py` | run through `run_f1.py` |
 | S9 250 hPa stream function maps | `supplementary_figures/figS9_psi250_trend_maps.py` | |
-
-Numbers quoted in the text come from `src/text_numbers/`: `kp2_p5_95_table_noMD_20261104.py` (pooled 5th-95th
-percentile ranges and width ratios), `fig1_pct_20261014.py` (land ranges), `gill_p5_95_20261015.py` (Gill couplet
-ranges) and `fig4_corr_20261013.py` (jet-gradient correlations).
 
 ## Inputs
 
