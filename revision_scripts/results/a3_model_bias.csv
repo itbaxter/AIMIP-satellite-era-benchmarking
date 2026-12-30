@@ -1,0 +1,108 @@
+metric,model,group,n_members,ens_mean,era5,bias,era5_percentile_in_members,era5_inside_p5_p95
+Land 2 m T,AMIP,AMIP,109,0.897,0.964,-0.067,74,yes
+Land 2 m T,AMIP_PIFORCING,AMIP-piForcing,7,0.600,0.964,-0.364,100,no
+Land 2 m T,NeuralGCM,AIMIP,5,0.794,0.964,-0.169,100,no
+Land 2 m T,NeuralGCM-HRD,AIMIP,5,0.800,0.964,-0.164,100,no
+Land 2 m T,ACE2_37,AI large ensemble,37,0.905,0.964,-0.058,73,yes
+Land 2 m T,ACE2_FIXED,AI large ensemble,37,0.207,0.964,-0.757,100,no
+Land 2 m T,ACE2-ERA5,AIMIP,5,0.270,0.964,-0.693,100,no
+Land 2 m T,MD-1p5,AIMIP,5,-0.278,0.964,-1.242,100,no
+Land 2 m T,DLESyM,AIMIP,5,0.654,0.964,-0.309,100,no
+Land 2 m T,ArchesWeather,AIMIP,5,1.199,0.964,+0.235,20,yes
+Land 2 m T,ArchesWeatherGen,AIMIP,5,0.813,0.964,-0.151,60,yes
+Land 2 m T,cBottle-1-3,AIMIP,5,0.787,0.964,-0.177,100,no
+Tropical T250,AMIP,AMIP,113,0.876,0.475,+0.401,0,no
+Tropical T250,AMIP_PIFORCING,AMIP-piForcing,7,0.825,0.475,+0.349,0,no
+Tropical T250,NGCM,AI large ensemble,37,0.557,0.475,+0.082,19,yes
+Tropical T250,NeuralGCM,AIMIP,5,0.987,0.475,+0.512,0,no
+Tropical T250,NeuralGCM-HRD,AIMIP,5,0.994,0.475,+0.519,0,no
+Tropical T250,ACE2_37,AI large ensemble,37,0.510,0.475,+0.035,22,yes
+Tropical T250,ACE2_FIXED,AI large ensemble,36,0.125,0.475,-0.350,100,no
+Tropical T250,ACE2-ERA5,AIMIP,5,0.094,0.475,-0.382,100,no
+Tropical T250,MD-1p5,AIMIP,5,0.165,0.475,-0.311,100,no
+Tropical T250,ArchesWeather,AIMIP,5,0.772,0.475,+0.297,0,no
+Tropical T250,ArchesWeatherGen,AIMIP,5,0.454,0.475,-0.022,60,yes
+Tropical T250,cBottle-1-3,AIMIP,5,0.453,0.475,-0.023,60,yes
+Tropical T850,AMIP,AMIP,113,0.442,nan,+nan,0,no
+Tropical T850,NGCM,AI large ensemble,37,0.318,nan,+nan,0,no
+Tropical T850,ACE2_37,AI large ensemble,37,0.206,nan,+nan,0,no
+Tropical T850,ACE2_FIXED,AI large ensemble,36,0.028,nan,+nan,0,no
+Tropical T850,ACE2-ERA5,AIMIP,5,0.063,nan,+nan,0,no
+Tropical T850,NeuralGCM,AIMIP,5,0.451,nan,+nan,0,no
+Tropical T850,NeuralGCM-HRD,AIMIP,5,0.469,nan,+nan,0,no
+Tropical T850,MD-1p5,AIMIP,5,-0.010,nan,+nan,0,no
+Tropical T850,ArchesWeather,AIMIP,5,0.416,nan,+nan,0,no
+Tropical T850,ArchesWeatherGen,AIMIP,5,0.293,nan,+nan,0,no
+Tropical T850,cBottle-1-3,AIMIP,5,0.185,nan,+nan,0,no
+Tropical ocean q850,AMIP,AMIP,111,0.240,-0.121,+0.361,0,no
+Tropical ocean q850,AMIP_PIFORCING,AMIP-piForcing,6,0.211,-0.121,+0.332,0,no
+Tropical ocean q850,NGCM,AI large ensemble,37,0.128,-0.121,+0.249,0,no
+Tropical ocean q850,NeuralGCM,AIMIP,5,0.130,-0.121,+0.251,0,no
+Tropical ocean q850,NeuralGCM-HRD,AIMIP,5,0.109,-0.121,+0.230,0,no
+Tropical ocean q850,ACE2_37,AI large ensemble,37,0.002,-0.121,+0.123,0,no
+Tropical ocean q850,ACE2_FIXED,AI large ensemble,37,0.048,-0.121,+0.169,0,no
+Tropical ocean q850,ACE2-ERA5,AIMIP,5,-0.014,-0.121,+0.107,0,no
+Tropical ocean q850,MD-1p5,AIMIP,5,-0.033,-0.121,+0.088,0,no
+Tropical ocean q850,ArchesWeather,AIMIP,5,-0.000,-0.121,+0.120,0,no
+Tropical ocean q850,ArchesWeatherGen,AIMIP,5,0.059,-0.121,+0.180,0,no
+Tropical ocean q850,cBottle-1-3,AIMIP,5,-0.017,-0.121,+0.104,0,no
+SH DJF jet,ACE2-ERA5,AIMIP,5,0.940,2.708,-1.768,80,yes
+SH DJF jet,ACE2_37,AI large ensemble,37,4.147,2.708,+1.440,16,yes
+SH DJF jet,ACE2_FIXED,AI large ensemble,36,0.731,2.708,-1.977,94,no
+SH DJF jet,AMIP,AMIP,102,3.035,2.708,+0.327,46,yes
+SH DJF jet,AMIP_PIFORCING,AMIP-piForcing,7,2.271,2.708,-0.437,71,yes
+SH DJF jet,ArchesWeather,AIMIP,5,3.774,2.708,+1.067,40,yes
+SH DJF jet,ArchesWeatherGen,AIMIP,5,1.796,2.708,-0.911,80,yes
+SH DJF jet,MD-1p5,AIMIP,5,0.565,2.708,-2.143,100,no
+SH DJF jet,NGCM,AI large ensemble,37,3.122,2.708,+0.415,43,yes
+SH DJF jet,NeuralGCM,AIMIP,5,2.082,2.708,-0.626,100,no
+SH DJF jet,NeuralGCM-HRD,AIMIP,5,2.013,2.708,-0.694,100,no
+SH DJF jet,cBottle-1-3,AIMIP,5,1.944,2.708,-0.763,100,no
+SH DJF gradient,ACE2-ERA5,AIMIP,5,0.384,2.207,-1.823,100,no
+SH DJF gradient,ACE2_37,AI large ensemble,37,3.155,2.207,+0.948,8,yes
+SH DJF gradient,ACE2_FIXED,AI large ensemble,36,-0.376,2.207,-2.582,100,no
+SH DJF gradient,AMIP,AMIP,102,2.886,2.207,+0.680,23,yes
+SH DJF gradient,AMIP_PIFORCING,AMIP-piForcing,7,1.140,2.207,-1.066,86,yes
+SH DJF gradient,ArchesWeather,AIMIP,5,0.927,2.207,-1.280,100,no
+SH DJF gradient,ArchesWeatherGen,AIMIP,5,-0.233,2.207,-2.440,100,no
+SH DJF gradient,MD-1p5,AIMIP,5,-1.216,2.207,-3.423,100,no
+SH DJF gradient,NGCM,AI large ensemble,37,0.934,2.207,-1.273,97,no
+SH DJF gradient,NeuralGCM,AIMIP,5,1.141,2.207,-1.066,80,no
+SH DJF gradient,NeuralGCM-HRD,AIMIP,5,1.082,2.207,-1.124,80,no
+SH DJF gradient,cBottle-1-3,AIMIP,5,1.574,2.207,-0.632,100,no
+Wave-train W,AMIP,AMIP,102,0.485,3.704,-3.219,100,no
+Wave-train W,AMIP_PIFORCING,AMIP-piForcing,7,0.152,3.704,-3.552,100,no
+Wave-train W,NGCM,AI large ensemble,37,0.681,3.704,-3.023,100,no
+Wave-train W,NeuralGCM,AIMIP,5,0.713,3.704,-2.990,100,no
+Wave-train W,NeuralGCM-HRD,AIMIP,5,0.730,3.704,-2.973,100,no
+Wave-train W,ACE2-ERA5,AIMIP,5,-0.026,3.704,-3.730,100,no
+Wave-train W,ACE2_37,AI large ensemble,37,1.205,3.704,-2.498,100,no
+Wave-train W,ACE2_FIXED,AI large ensemble,37,0.373,3.704,-3.330,100,no
+Wave-train W,MD-1p5,AIMIP,5,-0.893,3.704,-4.597,100,no
+Wave-train W,ArchesWeather,AIMIP,5,0.828,3.704,-2.876,100,no
+Wave-train W,ArchesWeatherGen,AIMIP,5,0.401,3.704,-3.302,100,no
+Wave-train W,cBottle-1-3,AIMIP,5,1.708,3.704,-1.996,100,no
+Wave-activity flux,AMIP,AMIP,102,0.368,1.192,-0.824,100,no
+Wave-activity flux,AMIP_PIFORCING,AMIP-piForcing,7,0.255,1.192,-0.937,100,no
+Wave-activity flux,NGCM,AI large ensemble,37,0.404,1.192,-0.787,100,no
+Wave-activity flux,NeuralGCM,AIMIP,5,0.473,1.192,-0.719,100,no
+Wave-activity flux,NeuralGCM-HRD,AIMIP,5,0.503,1.192,-0.688,100,no
+Wave-activity flux,ACE2-ERA5,AIMIP,5,0.316,1.192,-0.876,100,no
+Wave-activity flux,ACE2_37,AI large ensemble,37,0.425,1.192,-0.767,97,no
+Wave-activity flux,ACE2_FIXED,AI large ensemble,37,0.290,1.192,-0.901,100,no
+Wave-activity flux,MD-1p5,AIMIP,5,0.277,1.192,-0.914,100,no
+Wave-activity flux,ArchesWeather,AIMIP,5,0.406,1.192,-0.785,100,no
+Wave-activity flux,ArchesWeatherGen,AIMIP,5,0.581,1.192,-0.610,100,no
+Wave-activity flux,cBottle-1-3,AIMIP,5,0.516,1.192,-0.676,100,no
+Gill couplet,AMIP,AMIP,99,4.180,nan,+nan,0,no
+Gill couplet,AMIP_PIFORCING,AMIP-piForcing,7,4.150,nan,+nan,0,no
+Gill couplet,NGCM,AI large ensemble,37,3.391,nan,+nan,0,no
+Gill couplet,NeuralGCM,AIMIP,5,2.390,nan,+nan,0,no
+Gill couplet,NeuralGCM-HRD,AIMIP,5,2.405,nan,+nan,0,no
+Gill couplet,ACE2_37,AI large ensemble,37,3.731,nan,+nan,0,no
+Gill couplet,ACE2_FIXED,AI large ensemble,37,3.361,nan,+nan,0,no
+Gill couplet,ACE2-ERA5,AIMIP,5,4.033,nan,+nan,0,no
+Gill couplet,MD-1p5,AIMIP,5,1.459,nan,+nan,0,no
+Gill couplet,ArchesWeather,AIMIP,5,3.071,nan,+nan,0,no
+Gill couplet,ArchesWeatherGen,AIMIP,5,3.049,nan,+nan,0,no
+Gill couplet,cBottle-1-3,AIMIP,5,3.383,nan,+nan,0,no
