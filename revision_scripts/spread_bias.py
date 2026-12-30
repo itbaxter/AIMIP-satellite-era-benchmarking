@@ -1,20 +1,3 @@
-"""Revision analysis A1, A3 and A9 (response to the Stevens review, 2026-12-30).
-
-A1  Spread ratios against AMIP and AMIP-piForcing separately. The released table (src/text_numbers/
-    kp2_p5_95_table_noMD_20261104.py) pools AMIP and AMIP-piForcing members into one "physics-based" reference. Here
-    the 5th-95th percentile width of the pooled AIMIP members is divided by the width of AMIP alone, AMIP-piForcing
-    alone and the pooled reference, with and without MD-1p5.
-A3  Per-model bias. For every model and ensemble, the ensemble-mean 1981-2014 trend minus ERA5, the ERA5 percentile
-    within the model's own members, and whether ERA5 lies inside the model's 5th-95th percentile range.
-A9  MD-1p5 robustness. The AIMIP and all-AI pools are summarised with and without MD-1p5 so that the text can state
-    which results depend on it.
-
-Metrics and member lists are those of the released figures (1981-2014 trends per 34 yr, members pooled with equal
-weight). Run on Midway3 from this directory with
-    export AIMIP_TRENDS_DATA=/project/tas1/itbaxter/aimip/benchmarking_ai_circulation_trends/scripts MPLBACKEND=Agg
-    /project/tas1/itbaxter/conda-envs/genpy3/bin/python a1_a3_a9_spread_and_bias.py [OUTDIR]
-The released code must be importable; the default is ../src relative to this file.
-"""
 import csv
 import os
 import sys
@@ -29,9 +12,9 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "results")
 sys.argv = [sys.argv[0]]
 os.makedirs(OUT, exist_ok=True)
 
-import paths  # noqa: E402,F401
-import diag_mip_spread_table as t  # noqa: E402
-import diag_within_model_spread as d  # noqa: E402
+import paths  
+import diag_mip_spread_table as t  
+import diag_within_model_spread as d  
 
 AMIP = {"AMIP", "amip"}
 PIF = {"AMIP_PIFORCING", "amip_piforcing"}
